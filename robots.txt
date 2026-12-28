@@ -3,4 +3,4 @@ Allow: /
 Disallow: /app/
 Disallow: /telechargements/
 
-Sitemap: https://www.safeloc.ch/sitemap.xml
+Sitemap: https://www.locafiles.ch/sitemap.xml

@@ -1,5 +1,5 @@
 /*
- * Écran de secours : SafeLoc ne peut pas démarrer, le plus souvent parce que le navigateur (ou, sur
+ * Écran de secours : LocaFiles ne peut pas démarrer, le plus souvent parce que le navigateur (ou, sur
  * Android, « Android System WebView ») est trop ancien. Le programme principal ne se lit alors même pas.
  *
  * Ce fichier est chargé avant tous les autres et ne dépend d'aucun. Il est écrit dans le JavaScript d'il y
@@ -16,14 +16,14 @@
       // Application installée : son moteur est un composant d'Android, mis à jour par le Play Store.
       if (/; wv\)/.test(agent) || window.androidBridge)
         return [
-          'Ouvrez le Play Store, cherchez « Android System WebView », puis touchez « Mettre à jour ». Faites la même chose pour « Google Chrome ». Rouvrez ensuite SafeLoc.',
-          'Open the Play Store, search for “Android System WebView”, then tap “Update”. Do the same for “Google Chrome”. Then open SafeLoc again.'
+          'Ouvrez le Play Store, cherchez « Android System WebView », puis touchez « Mettre à jour ». Faites la même chose pour « Google Chrome ». Rouvrez ensuite LocaFiles.',
+          'Open the Play Store, search for “Android System WebView”, then tap “Update”. Do the same for “Google Chrome”. Then open LocaFiles again.'
         ];
-      return ['Ouvrez le Play Store et mettez votre navigateur à jour, par exemple « Google Chrome ». Rouvrez ensuite SafeLoc.', 'Open the Play Store and update your browser, for example “Google Chrome”. Then open SafeLoc again.'];
+      return ['Ouvrez le Play Store et mettez votre navigateur à jour, par exemple « Google Chrome ». Rouvrez ensuite LocaFiles.', 'Open the Play Store and update your browser, for example “Google Chrome”. Then open LocaFiles again.'];
     }
     if (/iPhone|iPad|iPod/.test(agent) || (/Macintosh/.test(agent) && navigator.maxTouchPoints > 1))
-      return ['Ouvrez « Réglages », « Général », puis « Mise à jour logicielle ». Rouvrez ensuite SafeLoc.', 'Open “Settings”, “General”, then “Software Update”. Then open SafeLoc again.'];
-    return ['Mettez votre navigateur à jour, ou ouvrez SafeLoc avec Google Chrome ou Microsoft Edge.', 'Update your browser, or open SafeLoc with Google Chrome or Microsoft Edge.'];
+      return ['Ouvrez « Réglages », « Général », puis « Mise à jour logicielle ». Rouvrez ensuite LocaFiles.', 'Open “Settings”, “General”, then “Software Update”. Then open LocaFiles again.'];
+    return ['Mettez votre navigateur à jour, ou ouvrez LocaFiles avec Google Chrome ou Microsoft Edge.', 'Update your browser, or open LocaFiles with Google Chrome or Microsoft Edge.'];
   }
 
   function preferred() {
@@ -56,16 +56,16 @@
     var how = advice();
     var fr = {
       lang: 'fr',
-      title: 'SafeLoc ne peut pas démarrer',
-      why: loading ? 'Une partie de SafeLoc n’a pas pu être chargée. Vérifiez votre connexion à Internet, puis touchez « Réessayer ».' : 'Le plus souvent, un programme de cet appareil est trop ancien pour SafeLoc.',
+      title: 'LocaFiles ne peut pas démarrer',
+      why: loading ? 'Une partie de LocaFiles n’a pas pu être chargée. Vérifiez votre connexion à Internet, puis touchez « Réessayer ».' : 'Le plus souvent, un programme de cet appareil est trop ancien pour LocaFiles.',
       how: loading ? '' : how[0],
       safe: 'Vos fichiers ne sont pas touchés.',
       again: 'Réessayer'
     };
     var en = {
       lang: 'en',
-      title: 'SafeLoc cannot start',
-      why: loading ? 'Part of SafeLoc could not be loaded. Check your Internet connection, then tap “Try again”.' : 'Most often, a program on this device is too old for SafeLoc.',
+      title: 'LocaFiles cannot start',
+      why: loading ? 'Part of LocaFiles could not be loaded. Check your Internet connection, then tap “Try again”.' : 'Most often, a program on this device is too old for LocaFiles.',
       how: loading ? '' : how[1],
       safe: 'Your files are not affected.',
       again: 'Try again'

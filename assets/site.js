@@ -1,4 +1,4 @@
-/* SafeLoc — petits compléments du site. Tout le contenu se lit sans ce fichier. */
+/* LocaFiles — petits compléments du site. Tout le contenu se lit sans ce fichier. */
 (function () {
   'use strict';
 

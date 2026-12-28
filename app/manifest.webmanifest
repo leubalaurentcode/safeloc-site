@@ -1,6 +1,6 @@
 {
-  "name": "SafeLoc",
-  "short_name": "SafeLoc",
+  "name": "LocaFiles",
+  "short_name": "LocaFiles",
   "description": "Vos fichiers, chez vous : sauvegardez, regardez et organisez vos photos, vidéos et documents sur vos propres disques, sans cloud.",
   "id": "./",
   "start_url": "./",
