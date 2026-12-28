@@ -1,7 +1,7 @@
 /* Service worker de SafeLoc : rend l'application utilisable hors connexion. */
-const VERSION = 'fe2871adfed5';
+const VERSION = '11ed4489e9af';
 const CACHE = `safeloc-${VERSION}`;
-const PRECACHE = ["./","assets/index-DhAI1kCK.js","assets/index-DvUt5hrL.css","assets/index.esm-BpJwXU3W.js","assets/index.esm-CgwTGUp6.js","assets/index.esm-DGb473wC.js","assets/index.esm-DYNKXAEc.js","secours.js","manifest.webmanifest","icons/icon-192.png","icons/icon-512.png","icons/favicon-32.png","icons/mark-96.png"];
+const PRECACHE = ["./","assets/index-2AzwSU14.js","assets/index-DvUt5hrL.css","assets/index.esm-BpJwXU3W.js","assets/index.esm-CgwTGUp6.js","assets/index.esm-DGb473wC.js","assets/index.esm-DYNKXAEc.js","secours.js","manifest.webmanifest","icons/icon-192.png","icons/icon-512.png","icons/favicon-32.png","icons/mark-96.png"];
 
 /**
  * La configuration du déploiement (projet Firebase…). Sans elle, l'application ne sait pas à quel compte
