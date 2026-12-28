@@ -1,0 +1,559 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SafeLoc — vos fichiers, chez vous</title>
+    <meta name="description" content="SafeLoc sauvegarde vos photos, vidéos et documents sur vos propres disques, et vous permet de les voir et de les organiser facilement. Deux copies qui se surveillent, sans cloud ni abonnement." />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="theme-color" content="#03182d" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="canonical" href="https://www.safeloc.ch/" />
+    <link rel="alternate" hreflang="fr" href="https://www.safeloc.ch/" />
+    <link rel="alternate" hreflang="en" href="https://www.safeloc.ch/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://www.safeloc.ch/" />
+    <link rel="icon" type="image/png" href="assets/favicon-48.png" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+    <link rel="preload" as="font" type="font/woff2" href="assets/fonts/besley-latin-wght-normal.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="assets/fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2" crossorigin />
+    <script src="assets/demo-avant.js"></script>
+    <link rel="stylesheet" href="assets/demo.css" />
+    <link rel="stylesheet" href="assets/site.css" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="SafeLoc" />
+    <meta property="og:title" content="SafeLoc — vos fichiers, chez vous" />
+    <meta property="og:description" content="SafeLoc sauvegarde vos photos, vidéos et documents sur vos propres disques, et vous permet de les voir et de les organiser facilement. Deux copies qui se surveillent, sans cloud ni abonnement." />
+    <meta property="og:url" content="https://www.safeloc.ch/" />
+    <meta property="og:locale" content="fr_CH" />
+    <meta property="og:image" content="https://www.safeloc.ch/assets/partage-fr.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+  </head>
+  <body class="page-index">
+    <a class="skip" href="#contenu">Aller au contenu</a>
+<svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true" focusable="false" width="0" height="0">
+  <defs>
+    <g id="i-auto"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.3V12l3.2 2.1"/></g>
+    <g id="i-two"><ellipse cx="7" cy="7.2" rx="4" ry="1.8"/><path d="M3 7.2v9.6c0 1 1.8 1.8 4 1.8s4-.8 4-1.8V7.2"/><path d="M3 12c0 1 1.8 1.8 4 1.8s4-.8 4-1.8"/><ellipse cx="17" cy="7.2" rx="4" ry="1.8"/><path d="M13 7.2v9.6c0 1 1.8 1.8 4 1.8s4-.8 4-1.8V7.2"/><path d="M13 12c0 1 1.8 1.8 4 1.8s4-.8 4-1.8"/></g>
+    <g id="i-check"><path d="M12 3l7 2.8v5.4c0 4.4-2.9 7.9-7 9.3-4.1-1.4-7-4.9-7-9.3V5.8L12 3z"/><path d="M8.8 12.2l2.3 2.3 4.2-4.6"/></g>
+    <g id="i-lock"><rect x="5" y="10.5" width="14" height="10" rx="2.2"/><path d="M8.2 10.5V8a3.8 3.8 0 017.6 0v2.5"/><path d="M12 14.5v2.2"/></g>
+    <g id="i-file"><path d="M7 3h7l4 4v13a1 1 0 01-1 1H7a1 1 0 01-1-1V4a1 1 0 011-1z"/><path d="M14 3v4h4"/><path d="M9 12.5h6M9 16h6"/></g>
+    <g id="i-copies"><rect x="8.5" y="8.5" width="11.5" height="12" rx="2"/><path d="M5.5 15.5A1.5 1.5 0 014 14V5.5A1.5 1.5 0 015.5 4H14a1.5 1.5 0 011.5 1.5"/></g>
+    <g id="i-edit"><path d="M4 20l1.1-4.4L15.8 4.9a1.9 1.9 0 012.7 0l.6.6a1.9 1.9 0 010 2.7L8.4 18.9 4 20z"/><path d="M13.8 6.9l3.3 3.3"/></g>
+    <g id="i-trash"><path d="M4.5 7h15M9.5 7V4.8a1 1 0 011-1h3a1 1 0 011 1V7"/><path d="M6.5 7l.8 12.2a1.5 1.5 0 001.5 1.4h6.4a1.5 1.5 0 001.5-1.4L17.5 7"/><path d="M10.2 11v5.5M13.8 11v5.5"/></g>
+    <g id="i-nas"><rect x="4" y="13" width="16" height="7" rx="1.8"/><path d="M7.5 16.5h.01M11 16.5h5.5"/><path d="M8.6 9.6a4.8 4.8 0 016.8 0M6 6.9a8.6 8.6 0 0112 0"/></g>
+    <g id="i-space"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5V12h8.5"/></g>
+    <g id="i-share"><circle cx="9" cy="8.5" r="3.2"/><path d="M3 19.5c.6-3.2 3-5 6-5s5.4 1.8 6 5"/><circle cx="17" cy="9.5" r="2.4"/><path d="M16.6 14.6c2.3.3 3.9 1.8 4.4 4.4"/></g>
+    <g id="i-simple"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 14c.9 1.3 2.1 2 3.5 2s2.6-.7 3.5-2"/><path d="M9 9.7v.6M15 9.7v.6"/></g>
+    <g id="i-monitor"><rect x="3" y="4" width="18" height="12" rx="1.8"/><path d="M9 20h6M12 16v4"/></g>
+    <g id="i-laptop"><rect x="5" y="5" width="14" height="10" rx="1.5"/><path d="M2.5 18.5h19l-1.6-3.5H4.1l-1.6 3.5z"/></g>
+    <g id="i-terminal"><rect x="3" y="4.5" width="18" height="15" rx="2"/><path d="M7 10l3 2.5L7 15M12.5 15H17"/></g>
+    <g id="i-phone"><rect x="7" y="2.8" width="10" height="18.4" rx="2.2"/><path d="M11 18.2h2"/></g>
+    <g id="i-devices"><rect x="2.5" y="4" width="11" height="16" rx="1.8"/><rect x="15.5" y="8" width="6" height="12" rx="1.4"/></g>
+    <g id="i-browser"><rect x="3" y="4.5" width="18" height="15" rx="2"/><path d="M3 9h18"/><path d="M6 6.8h.01M8.5 6.8h.01"/></g>
+    <g id="i-arrow"><path d="M4 12h15M13.5 6.5L19 12l-5.5 5.5"/></g>
+    <g id="i-photo"><rect x="3.5" y="5" width="17" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M4 17l5-4.5 3.5 3 3-2.5 4.5 4"/></g>
+    <g id="i-video"><rect x="3.5" y="6" width="12.5" height="12" rx="2"/><path d="M16 10.5l4.5-2.5v8L16 13.5"/></g>
+  </defs>
+</svg>
+
+    <header class="top">
+      <div class="wrap top-row">
+        <a class="brand" href="./" aria-label="SafeLoc, page d’accueil">
+          <img src="assets/mark-96.png" width="40" height="40" alt="" />
+          <span class="brand-name">Safe<b>Loc</b></span>
+        </a>
+        <nav class="top-nav" aria-label="Navigation principale">
+          <a href="./#principe">Le principe</a>
+          <a href="./#fonctions">Fonctions</a>
+          <a href="./#securite">Sécurité</a>
+          <a href="demos.html">Démos</a>
+          <a href="aide.html">Aide</a>
+        </nav>
+        <a class="top-lang" href="en/" lang="en" hreflang="en">English</a>
+        <a class="btn btn-accent top-cta" href="./#telecharger">Télécharger</a>
+      </div>
+    </header>
+
+    <main id="contenu">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <h1>Vos fichiers, <em>chez vous.</em></h1>
+      <p class="hero-lead">
+        SafeLoc sauvegarde vos photos, vos vidéos et vos documents sur vos propres disques — téléphone, ordinateur, disque externe, NAS — et vous permet de les voir et de les organiser facilement, réunis dans un seul écran et classés par date. En double exemplaire. Sans cloud et sans abonnement.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-accent" href="#telecharger">Télécharger SafeLoc</a>
+        <a class="btn btn-line" href="app/">Essayer dans le navigateur</a>
+      </div>
+      <ul class="hero-facts">
+        <li>Gratuit</li>
+        <li>Fonctionne sans Internet</li>
+        <li>Aucun fichier sur nos serveurs</li>
+      </ul>
+    </div>
+
+    <div class="hero-demo">
+<svg class="sprite" aria-hidden="true"><defs><g id="dm-1"><path d="M12 2l8 3v7c0 5-4 8-8 10-4-2-8-5-8-10V5Z"></path></g><g id="dm-2"><path d="M13 2 4 14h7l-1 8 9-12h-7Z"></path></g><g id="dm-3"><path d="M5 4h14a1 1 0 0 1 1 1v10H4V5a1 1 0 0 1 1-1ZM2 19h20"></path></g><g id="dm-4"><path fill="#12355b" d="M0 0h40v40H0Z"></path><path fill="#eef5fb" d="M0 32h40v8H0Z"></path><path fill="#8a5a2b" d="M18 27h4v6h-4Z"></path><path fill="#2f9e5b" d="M20 5 29 18h-4l7 9H8l7-9h-4Z"></path><path fill="#ffd34d" d="M17.5 6a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0ZM22.4 22a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"></path><path fill="#ff7b6b" d="M15.4 17a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"></path></g><g id="dm-5"><path fill="#3b2a6b" d="M0 0h40v40H0Z"></path><path fill="#ff8fb1" d="M6 13a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z"></path><path fill="#ffd34d" d="M21 11a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z"></path><path fill="#5fd0c5" d="M14 20a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z"></path><path fill="#d9d2f0" d="M11.5 19h1v18h-1ZM26.5 17h1v20h-1ZM19.5 26h1v11h-1Z"></path></g><g id="dm-6"><path d="M8 5v14l11-7Z"></path></g><g id="dm-7"><path fill="#dfe7f1" d="M0 0h40v40H0Z"></path><path fill="#fff" d="M9 4h16l7 7v25H9Z"></path><path fill="#b9c7da" d="M25 4v7h7Z"></path><path fill="#3d6ea8" d="M13 15h14v2H13ZM13 20h14v2H13ZM13 25h9v2h-9Z"></path><path fill="#b23c06" d="M23.4 30a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0Z"></path></g><g id="dm-8"><path d="M5 5h14l3 8v5a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1v-5ZM2 13h20M6 16h.01M10 16h.01"></path></g><g id="dm-9"><path d="M4 3h16a1 1 0 0 1 1 1v6H3V4a1 1 0 0 1 1-1ZM3 14h18v6a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1ZM7 7h.01M7 17h.01"></path></g><g id="dm-10"><path d="M8 13V5.5a1.5 1.5 0 0 1 3 0V11V9.5a1.5 1.5 0 0 1 3 0V11a1.5 1.5 0 0 1 3 0v1a1.5 1.5 0 0 1 3 0v4a6 6 0 0 1-6 6h-1.5c-2.5 0-4-1-5.5-3.5l-2.3-3.7a1.5 1.5 0 0 1 2.5-1.6L8 15"></path></g></defs></svg>
+<div class="demo" data-demo="broken-disk" data-all="demos.html"><div class="demo-head"><h2 class="demo-title">Un disque tombe en panne</h2><p class="demo-tag">Démo</p></div><div class="demo-room"><div class="demo-sizer" aria-hidden="true"><div class="demo-picture" aria-hidden="true"><div class="dm-stage" aria-hidden="true"><div class="dm-card"><div class="dm-route"><span class="dm-muted">From</span> &quot;Photos de famille&quot;</div><div class="dm-route"><span class="dm-muted">To</span> &quot;Disque externe&quot; + &quot;NAS du salon&quot;</div><div class="dm-badges"><span class="dm-badge is-twice" data-key="double"><svg class="dm-ico" viewBox="0 0 24 24"><use href="#dm-1"></use></svg>Sauvegarde double</span><span class="dm-badge is-info" data-key="auto"><svg class="dm-ico" viewBox="0 0 24 24"><use href="#dm-2"></use></svg>Auto</span></div></div><div class="dm-map"><div class="dm-side is-from n1"><div class="dm-box is-calm" data-key="pc"><div class="dm-box-top"><svg class="dm-ico dm-kind" viewBox="0 0 24 24"><use href="#dm-3"></use></svg><span class="dm-name">Mon ordinateur</span></div><div class="dm-files"><span class="dm-file is-ok" data-key="noel"><span class="dm-thumb"><svg class="dm-art" viewBox="0 0 40 40" preserveAspectRatio="xMidYMid slice"><use href="#dm-4"></use></svg></span><span class="dm-file-name">Noël.jpg</span></span><span class="dm-file is-ok" data-key="lea"><span class="dm-thumb"><svg class="dm-art" viewBox="0 0 40 40" preserveAspectRatio="xMidYMid slice"><use href="#dm-5"></use></svg><span class="dm-play"><svg class="dm-ico" viewBox="0 0 24 24"><use href="#dm-6"></use></svg></span></span><span class="dm-file-name">Anniversaire de Léa.mp4</span></span><span class="dm-file is-ok" data-key="impots"><span class="dm-thumb"><svg class="dm-art" viewBox="0 0 40 40" preserveAspectRatio="xMidYMid slice"><use href="#dm-7"></use></svg></span><span class="dm-file-name">Impôts.pdf</span></span></div></div></div><div class="dm-lane"><svg class="dm-links is-wide" viewBox="0 0 100 100" preserveAspectRatio="none"><path class="dm-link" d="M0 50C55 50 45 25 100 25"></path><path class="dm-link" d="M0 50C55 50 45 75 100 75"></path></svg><svg class="dm-links is-tall" viewBox="0 0 100 100" preserveAspectRatio="none"><path class="dm-link" d="M50 0C50 55 25 45 25 100"></path><path class="dm-link" d="M50 0C50 55 75 45 75 100"></path></svg></div><div class="dm-side is-to n2"><div class="dm-box is-calm" data-key="a"><div class="dm-box-top"><svg class="dm-ico dm-kind" viewBox="0 0 24 24"><use href="#dm-8"></use></svg><span class="dm-name">Disque externe</span></div><div class="dm-box-sub"><span class="dm-note">Première copie</span></div><div class="dm-files"><span class="dm-file is-ok" data-key="noel"><span class="dm-thumb"><svg class="dm-art" viewBox="0 0 40 40" preserveAspectRatio="xMidYMid slice"><use href="#dm-4"></use></svg></span><span class="dm-file-name">Noël.jpg</span></span><span class="dm-file is-ok" data-key="lea"><span class="dm-thumb"><svg class="dm-art" viewBox="0 0 40 40" preserveAspectRatio="xMidYMid slice"><use href="#dm-5"></use></svg><span class="dm-play"><svg class="dm-ico" viewBox="0 0 24 24"><use href="#dm-6"></use></svg></span></span><span class="dm-file-name">Anniversaire de Léa.mp4</span></span><span class="dm-file is-ok" data-key="impots"><span class="dm-thumb"><svg class="dm-art" viewBox="0 0 40 40" preserveAspectRatio="xMidYMid slice"><use href="#dm-7"></use></svg></span><span class="dm-file-name">Impôts.pdf</span></span></div></div><div class="dm-box is-calm" data-key="b"><div class="dm-box-top"><svg class="dm-ico dm-kind" viewBox="0 0 24 24"><use href="#dm-9"></use></svg><span class="dm-name">NAS du salon</span></div><div class="dm-box-sub"><span class="dm-note">Seconde copie</span></div><div class="dm-files"><span class="dm-file is-ok" data-key="noel"><span class="dm-thumb"><svg class="dm-art" viewBox="0 0 40 40" preserveAspectRatio="xMidYMid slice"><use href="#dm-4"></use></svg></span><span class="dm-file-name">Noël.jpg</span></span><span class="dm-file is-ok" data-key="lea"><span class="dm-thumb"><svg class="dm-art" viewBox="0 0 40 40" preserveAspectRatio="xMidYMid slice"><use href="#dm-5"></use></svg><span class="dm-play"><svg class="dm-ico" viewBox="0 0 24 24"><use href="#dm-6"></use></svg></span></span><span class="dm-file-name">Anniversaire de Léa.mp4</span></span><span class="dm-file is-ok" data-key="impots"><span class="dm-thumb"><svg class="dm-art" viewBox="0 0 40 40" preserveAspectRatio="xMidYMid slice"><use href="#dm-7"></use></svg></span><span class="dm-file-name">Impôts.pdf</span></span></div></div></div></div></div></div><div class="demo-say"><div class="demo-status"><p class="demo-count">Étape 1 sur 6</p><p class="demo-text">Vos 3 fichiers sont copiés sur deux stockages. Que se passe-t-il si l’un des deux casse ?</p></div></div></div><div class="demo-sizer" aria-hidden="true"><div class="demo-picture" aria-hidden="true"><div class="dm-stage" aria-hidden="true"><div class="dm-card"><div class="dm-route"><span class="dm-muted">From</span> &quot;Photos de famille&quot;</div><div class="dm-route"><span class="dm-muted">To</span> &quot;Disque externe&quot; + &quot;NAS du salon&quot;</div><div class="dm-badges"><span class="dm-badge is-twice" data-key="double"><svg class="dm-ico" viewBox="0 0 24 24"><use href="#dm-1"></use></svg>Sauvegarde double</span><span class="dm-badge is-info" data-key="auto"><svg class="dm-ico" viewBox="0 0 24 24"><use href="#dm-2"></use></svg>Auto</span></div></div><div class="dm-map"><div class="dm-side is-from n1"><div class="dm-box is-calm" data-key="pc"><div class="dm-box-top"><svg class="dm-ico dm-kind" viewBox="0 0 24 24"><use href="#dm-3"></use></svg><span class="dm-name">Mon ordinateur</span></div><div class="dm-files"><span class="dm-file is-ok" data-key="noel"><span class="dm-thumb"><svg class="dm-art" viewBox="0 0 40 40" preserveAspectRatio="xMidYMid slice"><use href="#dm-4"></use></svg></span><span class="dm-file-name">Noël.jpg</span></span><span class="dm-file is-ok" data-key="lea"><span class="dm-thumb"><svg class="dm-art" viewBox="0 0 40 40" preserveAspectRatio="xMidYMid slice"><use href="#dm-5"></use></svg><span class="dm-play"><svg class="dm-ico" viewBox="0 0 24 24"><use href="#dm-6"></use></svg></span></span><span class="dm-file-name">Anniversaire de Léa.mp4</span></span><span class="dm-file is-ok" data-key="impots"><span class="dm-thumb"><svg class="dm-art" viewBox="0 0 40 40" preserveAspectRatio="xMidYMid slice"><use href="#dm-7"></use></svg></span><span class="dm-file-name">Impôts.pdf</span></span></div></div></div><div class="dm-lane"><svg class="dm-links is-wide" viewBox="0 0 100 100" preserveAspectRatio="none"><path class="dm-link is-cut" d="M0 50C55 50 45 25 100 25"></path><path class="dm-link" d="M0 50C55 50 45 75 100 75"></path></svg><svg class="dm-links is-tall" viewBox="0 0 100 100" preserveAspectRatio="none"><path class="dm-link is-cut" d="M50 0C50 55 25 45 25 100"></path><path class="dm-link" d="M50 0C50 55 75 45 75 100"></path></svg></div><div class="dm-side is-to n2"><div class="dm-box is-down" data-key="a"><div class="dm-box-top"><svg class="dm-ico dm-kind" viewBox="0 0 24 24"><use href="#dm-8"></use></svg><span class="dm-name">Disque externe</span></div><div class="dm-box-sub"><span class="dm-note">Première copie</span><span class="dm-pill">En panne</span></div><div class="dm-files"><span class="dm-file is-hole" data-key="noel"><span class="dm-thumb"><svg class="dm-art" viewBox="0 0 40 40" preserveAspectRatio="xMidYMid slice"><use href="#dm-4"></use></svg></span><span class="dm-file-name">Noël.jpg</span><span class="dm-word">manque</span></span><span class="dm-file is-hole" data-key="lea"><span class="dm-thumb"><svg class="dm-art" viewBox="0 0 40 40" preserveAspectRatio="xMidYMid slice"><use href="#dm-5"></use></svg><span class="dm-play"><svg class="dm-ico" viewBox="0 0 24 24"><use href="#dm-6"></use></svg></span></span><span class="dm-file-name">Anniversaire de Léa.mp4</span><span class="dm-word">manque</span></span><span class="dm-file is-hole" data-key="impots"><span class="dm-thumb"><svg class="dm-art" viewBox="0 0 40 40" preserveAspectRatio="xMidYMid slice"><use href="#dm-7"></use></svg></span><span class="dm-file-name">Impôts.pdf</span><span class="dm-word">manque</span></span></div></div><div class="dm-box is-calm" data-key="b"><div class="dm-box-top"><svg class="dm-ico dm-kind" viewBox="0 0 24 24"><use href="#dm-9"></use></svg><span class="dm-name">NAS du salon</span></div><div class="dm-box-sub"><span class="dm-note">Seconde copie</span></div><div class="dm-files"><span class="dm-file is-ok" data-key="noel"><span class="dm-thumb"><svg class="dm-art" viewBox="0 0 40 40" preserveAspectRatio="xMidYMid slice"><use href="#dm-4"></use></svg></span><span class="dm-file-name">Noël.jpg</span></span><span class="dm-file is-ok" data-key="lea"><span class="dm-thumb"><svg class="dm-art" viewBox="0 0 40 40" preserveAspectRatio="xMidYMid slice"><use href="#dm-5"></use></svg><span class="dm-play"><svg class="dm-ico" viewBox="0 0 24 24"><use href="#dm-6"></use></svg></span></span><span class="dm-file-name">Anniversaire de Léa.mp4</span></span><span class="dm-file is-ok" data-key="impots"><span class="dm-thumb"><svg class="dm-art" viewBox="0 0 40 40" preserveAspectRatio="xMidYMid slice"><use href="#dm-7"></use></svg></span><span class="dm-file-name">Impôts.pdf</span></span></div></div></div></div></div></div><div class="demo-say"><div class="demo-status"><p class="demo-count">Étape 2 sur 6</p><p class="demo-text">Le disque externe ne marche plus. Rien n’est perdu : vos 3 fichiers sont toujours sur le NAS du salon.</p></div></div></div><div class="demo-sizer" aria-hidden="true"><div class="demo-picture" aria-hidden="true"><div class="dm-stage" aria-hidden="true"><div class="dm-panel"><div class="dm-panel-top"><b class="dm-name">Stockages</b></div><div class="dm-panel-body"><div class="dm-row is-line"><svg class="dm-ico dm-kind" viewBox="0 0 24 24"><use href="#dm-9"></use></svg><span class="dm-row-text"><span class="dm-row-label">NAS du salon</span><span class="dm-badge is-ok">Accessible</span></span></div><div class="dm-row is-line"><svg class="dm-ico dm-kind" viewBox="0 0 24 24"><use href="#dm-8"></use></svg><span class="dm-row-text"><span class="dm-row-label">Disque externe</span><span class="dm-badge is-alert">Non connecté</span></span></div><div class="dm-buttons"><span class="dm-button is-plain"><span class="">Ouvrir</span></span><span class="dm-button is-plain"><span class="">Partager</span></span><span class="dm-button is-plain is-hot"><span class="">Modifier</span><span class="dm-here"><svg class="dm-ico" viewBox="0 0 24 24"><use href="#dm-10"></use></svg>Ici</span></span></div></div></div></div></div><div class="demo-say"><div class="demo-status"><p class="demo-count">Étape 3 sur 6</p><p class="demo-text">Le disque neuf est branché. Dans « Stockages », touchez l’ancien disque, puis « Modifier ».</p></div></div></div><div class="demo-sizer" aria-hidden="true"><div class="demo-picture" aria-hidden="true"><div class="dm-stage" aria-hidden="true"><div class="dm-panel"><div class="dm-panel-top"><svg class="dm-ico dm-kind" viewBox="0 0 24 24"><use href="#dm-8"></use></svg><b class="dm-name">Disque externe</b></div><div class="dm-panel-body"><div class="dm-heading">Intégrité des fichiers</div><div class="dm-buttons"><span class="dm-button is-plain"><span class="">Contrôle rapide</span></span><span class="dm-button is-plain"><span class="">Vérification complète</span></span></div><div class="dm-buttons"><span class="dm-button is-plain is-hot"><span class="">Remplacer ce disque…</span><span class="dm-here"><svg class="dm-ico" viewBox="0 0 24 24"><use href="#dm-10"></use></svg>Ici</span></span></div></div></div></div></div><div class="demo-say"><div class="demo-status"><p class="demo-count">Étape 4 sur 6</p><p class="demo-text">Touchez « Remplacer ce disque… ». SafeLoc ne recopie rien tant que vous ne l’avez pas demandé.</p></div></div></div><div class="demo-sizer" aria-hidden="true"><div class="demo-picture" aria-hidden="true"><div class="dm-stage" aria-hidden="true"><div class="dm-panel"><div class="dm-panel-top"><b class="dm-name">Remplacer « Disque externe » par « Disque neuf » ?</b></div><div class="dm-panel-body"><div class="dm-row is-line"><svg class="dm-ico dm-kind" viewBox="0 0 24 24"><use href="#dm-8"></use></svg><span class="dm-row-text"><span class="dm-row-label">Disque neuf</span><span class="dm-badge is-ok">Accessible</span></span></div><div class="dm-buttons"><span class="dm-button is-plain"><span class="">Annuler</span></span><span class="dm-button is-main is-hot"><span class="">Remplacer et recopier</span><span class="dm-here"><svg class="dm-ico" viewBox="0 0 24 24"><use href="#dm-10"></use></svg>Ici</span></span></div></div></div></div></div><div class="demo-say"><div class="demo-status"><p class="demo-count">Étape 5 sur 6</p><p class="demo-text">Touchez « Un nouveau stockage… », choisissez le disque neuf, puis confirmez : « Remplacer et recopier ».</p></div></div></div><div class="demo-sizer" aria-hidden="true"><div class="demo-picture" aria-hidden="true"><div class="dm-stage" aria-hidden="true"><div class="dm-card"><div class="dm-route"><span class="dm-muted">From</span> &quot;Photos de famille&quot;</div><div class="dm-route"><span class="dm-muted">To</span> &quot;Disque neuf&quot; + &quot;NAS du salon&quot;</div><div class="dm-badges"><span class="dm-badge is-twice" data-key="double"><svg class="dm-ico" viewBox="0 0 24 24"><use href="#dm-1"></use></svg>Sauvegarde double</span><span class="dm-badge is-info" data-key="auto"><svg class="dm-ico" viewBox="0 0 24 24"><use href="#dm-2"></use></svg>Auto</span></div></div><div class="dm-map"><div class="dm-side is-from n1"><div class="dm-box is-calm" data-key="pc"><div class="dm-box-top"><svg class="dm-ico dm-kind" viewBox="0 0 24 24"><use href="#dm-3"></use></svg><span class="dm-name">Mon ordinateur</span></div><div class="dm-files"><span class="dm-file is-ok" data-key="noel"><span class="dm-thumb"><svg class="dm-art" viewBox="0 0 40 40" preserveAspectRatio="xMidYMid slice"><use href="#dm-4"></use></svg></span><span class="dm-file-name">Noël.jpg</span></span><span class="dm-file is-ok" data-key="lea"><span class="dm-thumb"><svg class="dm-art" viewBox="0 0 40 40" preserveAspectRatio="xMidYMid slice"><use href="#dm-5"></use></svg><span class="dm-play"><svg class="dm-ico" viewBox="0 0 24 24"><use href="#dm-6"></use></svg></span></span><span class="dm-file-name">Anniversaire de Léa.mp4</span></span><span class="dm-file is-ok" data-key="impots"><span class="dm-thumb"><svg class="dm-art" viewBox="0 0 40 40" preserveAspectRatio="xMidYMid slice"><use href="#dm-7"></use></svg></span><span class="dm-file-name">Impôts.pdf</span></span></div></div></div><div class="dm-lane"><svg class="dm-links is-wide" viewBox="0 0 100 100" preserveAspectRatio="none"><path class="dm-link" d="M0 50C55 50 45 25 100 25"></path><path class="dm-link" d="M0 50C55 50 45 75 100 75"></path></svg><svg class="dm-links is-tall" viewBox="0 0 100 100" preserveAspectRatio="none"><path class="dm-link" d="M50 0C50 55 25 45 25 100"></path><path class="dm-link" d="M50 0C50 55 75 45 75 100"></path></svg></div><div class="dm-side is-to n2"><div class="dm-box is-good" data-key="a"><div class="dm-box-top"><svg class="dm-ico dm-kind" viewBox="0 0 24 24"><use href="#dm-8"></use></svg><span class="dm-name">Disque neuf</span></div><div class="dm-box-sub"><span class="dm-note">Première copie</span><span class="dm-pill">Copie complète</span></div><div class="dm-files"><span class="dm-file is-ok" data-key="noel"><span class="dm-thumb"><svg class="dm-art" viewBox="0 0 40 40" preserveAspectRatio="xMidYMid slice"><use href="#dm-4"></use></svg></span><span class="dm-file-name">Noël.jpg</span></span><span class="dm-file is-ok" data-key="lea"><span class="dm-thumb"><svg class="dm-art" viewBox="0 0 40 40" preserveAspectRatio="xMidYMid slice"><use href="#dm-5"></use></svg><span class="dm-play"><svg class="dm-ico" viewBox="0 0 24 24"><use href="#dm-6"></use></svg></span></span><span class="dm-file-name">Anniversaire de Léa.mp4</span></span><span class="dm-file is-ok" data-key="impots"><span class="dm-thumb"><svg class="dm-art" viewBox="0 0 40 40" preserveAspectRatio="xMidYMid slice"><use href="#dm-7"></use></svg></span><span class="dm-file-name">Impôts.pdf</span></span></div></div><div class="dm-box is-calm" data-key="b"><div class="dm-box-top"><svg class="dm-ico dm-kind" viewBox="0 0 24 24"><use href="#dm-9"></use></svg><span class="dm-name">NAS du salon</span></div><div class="dm-box-sub"><span class="dm-note">Seconde copie</span></div><div class="dm-files"><span class="dm-file is-ok" data-key="noel"><span class="dm-thumb"><svg class="dm-art" viewBox="0 0 40 40" preserveAspectRatio="xMidYMid slice"><use href="#dm-4"></use></svg></span><span class="dm-file-name">Noël.jpg</span></span><span class="dm-file is-ok" data-key="lea"><span class="dm-thumb"><svg class="dm-art" viewBox="0 0 40 40" preserveAspectRatio="xMidYMid slice"><use href="#dm-5"></use></svg><span class="dm-play"><svg class="dm-ico" viewBox="0 0 24 24"><use href="#dm-6"></use></svg></span></span><span class="dm-file-name">Anniversaire de Léa.mp4</span></span><span class="dm-file is-ok" data-key="impots"><span class="dm-thumb"><svg class="dm-art" viewBox="0 0 40 40" preserveAspectRatio="xMidYMid slice"><use href="#dm-7"></use></svg></span><span class="dm-file-name">Impôts.pdf</span></span></div></div></div></div></div></div><div class="demo-say"><div class="demo-status"><p class="demo-count">Étape 6 sur 6</p><p class="demo-text">SafeLoc recopie tout depuis le NAS du salon et relit chaque copie. Vos fichiers sont de nouveau sur deux stockages.</p></div></div></div><div class="demo-live" data-demo-live=""><div class="demo-picture" aria-hidden="true"><div class="dm-stage" aria-hidden="true"><div class="dm-card"><div class="dm-route"><span class="dm-muted">From</span> &quot;Photos de famille&quot;</div><div class="dm-route"><span class="dm-muted">To</span> &quot;Disque externe&quot; + &quot;NAS du salon&quot;</div><div class="dm-badges"><span class="dm-badge is-twice" data-key="double"><svg class="dm-ico" viewBox="0 0 24 24"><use href="#dm-1"></use></svg>Sauvegarde double</span><span class="dm-badge is-info" data-key="auto"><svg class="dm-ico" viewBox="0 0 24 24"><use href="#dm-2"></use></svg>Auto</span></div></div><div class="dm-map"><div class="dm-side is-from n1"><div class="dm-box is-calm" data-key="pc"><div class="dm-box-top"><svg class="dm-ico dm-kind" viewBox="0 0 24 24"><use href="#dm-3"></use></svg><span class="dm-name">Mon ordinateur</span></div><div class="dm-files"><span class="dm-file is-ok" data-key="noel"><span class="dm-thumb"><svg class="dm-art" viewBox="0 0 40 40" preserveAspectRatio="xMidYMid slice"><use href="#dm-4"></use></svg></span><span class="dm-file-name">Noël.jpg</span></span><span class="dm-file is-ok" data-key="lea"><span class="dm-thumb"><svg class="dm-art" viewBox="0 0 40 40" preserveAspectRatio="xMidYMid slice"><use href="#dm-5"></use></svg><span class="dm-play"><svg class="dm-ico" viewBox="0 0 24 24"><use href="#dm-6"></use></svg></span></span><span class="dm-file-name">Anniversaire de Léa.mp4</span></span><span class="dm-file is-ok" data-key="impots"><span class="dm-thumb"><svg class="dm-art" viewBox="0 0 40 40" preserveAspectRatio="xMidYMid slice"><use href="#dm-7"></use></svg></span><span class="dm-file-name">Impôts.pdf</span></span></div></div></div><div class="dm-lane"><svg class="dm-links is-wide" viewBox="0 0 100 100" preserveAspectRatio="none"><path class="dm-link" d="M0 50C55 50 45 25 100 25"></path><path class="dm-link" d="M0 50C55 50 45 75 100 75"></path></svg><svg class="dm-links is-tall" viewBox="0 0 100 100" preserveAspectRatio="none"><path class="dm-link" d="M50 0C50 55 25 45 25 100"></path><path class="dm-link" d="M50 0C50 55 75 45 75 100"></path></svg></div><div class="dm-side is-to n2"><div class="dm-box is-calm" data-key="a"><div class="dm-box-top"><svg class="dm-ico dm-kind" viewBox="0 0 24 24"><use href="#dm-8"></use></svg><span class="dm-name">Disque externe</span></div><div class="dm-box-sub"><span class="dm-note">Première copie</span></div><div class="dm-files"><span class="dm-file is-ok" data-key="noel"><span class="dm-thumb"><svg class="dm-art" viewBox="0 0 40 40" preserveAspectRatio="xMidYMid slice"><use href="#dm-4"></use></svg></span><span class="dm-file-name">Noël.jpg</span></span><span class="dm-file is-ok" data-key="lea"><span class="dm-thumb"><svg class="dm-art" viewBox="0 0 40 40" preserveAspectRatio="xMidYMid slice"><use href="#dm-5"></use></svg><span class="dm-play"><svg class="dm-ico" viewBox="0 0 24 24"><use href="#dm-6"></use></svg></span></span><span class="dm-file-name">Anniversaire de Léa.mp4</span></span><span class="dm-file is-ok" data-key="impots"><span class="dm-thumb"><svg class="dm-art" viewBox="0 0 40 40" preserveAspectRatio="xMidYMid slice"><use href="#dm-7"></use></svg></span><span class="dm-file-name">Impôts.pdf</span></span></div></div><div class="dm-box is-calm" data-key="b"><div class="dm-box-top"><svg class="dm-ico dm-kind" viewBox="0 0 24 24"><use href="#dm-9"></use></svg><span class="dm-name">NAS du salon</span></div><div class="dm-box-sub"><span class="dm-note">Seconde copie</span></div><div class="dm-files"><span class="dm-file is-ok" data-key="noel"><span class="dm-thumb"><svg class="dm-art" viewBox="0 0 40 40" preserveAspectRatio="xMidYMid slice"><use href="#dm-4"></use></svg></span><span class="dm-file-name">Noël.jpg</span></span><span class="dm-file is-ok" data-key="lea"><span class="dm-thumb"><svg class="dm-art" viewBox="0 0 40 40" preserveAspectRatio="xMidYMid slice"><use href="#dm-5"></use></svg><span class="dm-play"><svg class="dm-ico" viewBox="0 0 24 24"><use href="#dm-6"></use></svg></span></span><span class="dm-file-name">Anniversaire de Léa.mp4</span></span><span class="dm-file is-ok" data-key="impots"><span class="dm-thumb"><svg class="dm-art" viewBox="0 0 40 40" preserveAspectRatio="xMidYMid slice"><use href="#dm-7"></use></svg></span><span class="dm-file-name">Impôts.pdf</span></span></div></div></div></div></div></div><div class="demo-say"><div class="demo-status" role="status"><p class="demo-count">Étape 1 sur 6</p><p class="demo-text">Vos 3 fichiers sont copiés sur deux stockages. Que se passe-t-il si l’un des deux casse ?</p></div></div></div></div><ol class="demo-script"><li>Vos 3 fichiers sont copiés sur deux stockages. Que se passe-t-il si l’un des deux casse ?</li><li>Le disque externe ne marche plus. Rien n’est perdu : vos 3 fichiers sont toujours sur le NAS du salon.</li><li>Le disque neuf est branché. Dans « Stockages », touchez l’ancien disque, puis « Modifier ».</li><li>Touchez « Remplacer ce disque… ». SafeLoc ne recopie rien tant que vous ne l’avez pas demandé.</li><li>Touchez « Un nouveau stockage… », choisissez le disque neuf, puis confirmez : « Remplacer et recopier ».</li><li>SafeLoc recopie tout depuis le NAS du salon et relit chaque copie. Vos fichiers sont de nouveau sur deux stockages.</li><li>Avec deux stockages, un disque peut casser : l’autre garde tout.</li></ol><div class="demo-foot" data-demo-foot=""><p class="demo-example">Ceci est un exemple. Vos fichiers ne sont pas touchés.</p><div class="demo-actions"><button class="btn btn-accent demo-next" type="button" data-do="next" data-key="next">Simuler une panne de disque</button></div></div></div>
+<p class="demo-all"><a href="demos.html">Toutes les démos</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="principe">
+  <div class="wrap cols">
+    <p class="label">Le principe</p>
+    <div class="body">
+      <h2 class="sec-title">Trois étapes, puis vous n’y pensez plus.</h2>
+      <p class="sec-intro">SafeLoc copie vos fichiers d’un endroit à un autre, sur des disques qui vous appartiennent. Rien ne passe par Internet.</p>
+
+      <ol class="steps">
+        <li class="step">
+          <span class="step-num" aria-hidden="true">1</span>
+          <div class="step-text">
+            <h3>Choisissez où garder vos copies</h3>
+            <p>Un dossier de votre ordinateur, un disque externe, une clé USB, un NAS. SafeLoc appelle cela un stockage. Vous pouvez en ajouter autant que vous voulez.</p>
+          </div>
+          <figure class="shot">
+            <picture>
+              <source media="(max-width: 40rem)" srcset="assets/captures/fr-stockages-mobile.webp" width="390" height="844" />
+              <img src="assets/captures/fr-stockages.webp" width="1280" height="424" alt="L’écran «&nbsp;Stockages&nbsp;» de SafeLoc&nbsp;: un disque de sauvegarde, le NAS de la maison, et le dossier «&nbsp;Photos de famille&nbsp;» à sauvegarder." loading="lazy" />
+            </picture>
+          </figure>
+        </li>
+        <li class="step">
+          <span class="step-num" aria-hidden="true">2</span>
+          <div class="step-text">
+            <h3>Dites quoi sauvegarder, et quand</h3>
+            <p>Sur téléphone, cochez simplement vos albums&nbsp;: appareil photo, WhatsApp, captures d’écran. Ailleurs, désignez un dossier. Trois questions et c’est réglé&nbsp;: quoi, où, et quand. Automatiquement à chaque nouveau fichier, ou seulement quand vous le demandez.</p>
+          </div>
+          <figure class="shot">
+            <picture>
+              <source media="(max-width: 40rem)" srcset="assets/captures/fr-assistant-mobile.webp" width="390" height="844" />
+              <img src="assets/captures/fr-assistant.webp" width="1280" height="800" alt="L’assistant de sauvegarde, à la troisième et dernière question&nbsp;: le dossier «&nbsp;Photos de famille&nbsp;» sera copié automatiquement vers deux stockages." loading="lazy" />
+            </picture>
+          </figure>
+        </li>
+        <li class="step">
+          <span class="step-num" aria-hidden="true">3</span>
+          <div class="step-text">
+            <h3>Retrouvez tout, à tout moment</h3>
+            <p>«&nbsp;Visionner&nbsp;» réunit vos photos, vos vidéos, vos documents et votre musique, par année et par mois. Choisissez un ou plusieurs types de fichiers, cherchez un nom, touchez pour ouvrir, téléchargez ou renommez. Les nouveaux fichiers y apparaissent d’eux-mêmes.</p>
+          </div>
+          <div class="shot-pair">
+            <figure class="shot shot-wide">
+              <img src="assets/captures/fr-voir.webp" width="1280" height="800" alt="L’écran «&nbsp;Visionner&nbsp;» de SafeLoc&nbsp;: les photos sauvegardées, réunies en vignettes et classées par mois." loading="lazy" />
+            </figure>
+            <figure class="shot">
+              <img src="assets/captures/fr-voir-mobile.webp" width="390" height="844" alt="Le même écran sur un téléphone." loading="lazy" />
+            </figure>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="band band-card" id="fonctions">
+  <div class="wrap cols">
+    <p class="label">Fonctions</p>
+    <div class="body">
+      <h2 class="sec-title">Sauvegarder, voir et organiser, sans dépendre d’un cloud.</h2>
+      <ul class="ledger">
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-auto" /></svg>
+          <h3>Automatique ou à la demande</h3>
+          <p>Seuls les fichiers nouveaux ou modifiés sont copiés. Sur ordinateur, SafeLoc continue en arrière-plan, près de l’horloge.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-two" /></svg>
+          <h3>Deux copies indépendantes</h3>
+          <p>Un stockage au minimum, deux au maximum. Avec deux, les copies se surveillent&nbsp;: chaque fois que vous ouvrez un fichier, SafeLoc le lit sur l’un et contrôle l’autre, puis répare celui qui serait abîmé.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-check" /></svg>
+          <h3>Chaque copie est vérifiée</h3>
+          <p>Chaque fichier copié est relu et comparé à l’original. Une vérification complète relit tout un disque et dresse un rapport, pour savoir s’il est temps de le remplacer.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-copies" /></svg>
+          <h3>Pas de doublons par surprise</h3>
+          <p>Des fichiers déjà sauvegardés&nbsp;? SafeLoc vous le dit avant de copier, et c’est vous qui décidez. Il vous prévient aussi quand un dossier est déjà sauvegardé sur un autre disque.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-file" /></svg>
+          <h3>Des fichiers tout simples</h3>
+          <p>Vos fichiers sont copiés tels quels. Ils restent lisibles par n’importe quel logiciel, même sans SafeLoc.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-space" /></svg>
+          <h3>De la place retrouvée</h3>
+          <p>Une fois vos fichiers sauvegardés et vérifiés, SafeLoc vous propose de les effacer de l’appareil d’origine. La demande s’ouvre après chaque sauvegarde, ou vous attend sur l’accueil&nbsp;: à vous de choisir. Rien ne s’efface sans votre accord.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-edit" /></svg>
+          <h3>Tout se change après coup</h3>
+          <p>Un seul bouton, «&nbsp;Modifier&nbsp;»&nbsp;: le nom, la source, les stockages, le moment. Retirer une source ou en ajouter une autre n’efface rien de ce qui est déjà sauvegardé.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-photo" /></svg>
+          <h3>Toutes vos photos, d’un coup d’œil</h3>
+          <p>L’onglet «&nbsp;Visionner&nbsp;» réunit les photos et les vidéos de vos stockages, classées par année et par mois. Touchez-en une pour la voir en grand, puis faites défiler les suivantes du doigt.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-phone" /></svg>
+          <h3>Vos fichiers récents, même sans le disque</h3>
+          <p>Dans l’application installée, SafeLoc garde sur l’appareil une copie de vos fichiers récents, 2 Go au plus au départ (sur iPhone et iPad, à partir d’iOS 26). Vous les regardez partout, même loin de votre disque ou de votre NAS.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-trash" /></svg>
+          <h3>Corbeille et anciennes versions</h3>
+          <p>Un fichier supprimé reste trente jours dans la corbeille de son stockage. Un fichier remplacé par une sauvegarde garde ses cinq dernières versions.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-nas" /></svg>
+          <h3>Votre NAS, sans rien installer</h3>
+          <p>Sur Android, SafeLoc trouve les disques de votre Wi-Fi et s’y connecte directement. Sur ordinateur et sur iPhone, il utilise le NAS comme un dossier ordinaire.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-devices" /></svg>
+          <h3>Vos réglages vous suivent</h3>
+          <p>La liste de vos stockages et de vos sauvegardes est gardée là où vous le décidez&nbsp;: avec votre compte, ou sur un de vos propres stockages. Dans ce second mode, tout est chez vous, fichiers comme réglages. Après une réinstallation, vos sauvegardes sont de nouveau là.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-share" /></svg>
+          <h3>Partage avec vos proches</h3>
+          <p>Donnez accès à un stockage à d’autres personnes, par leur adresse e-mail&nbsp;: pour consulter seulement, ou pour modifier aussi.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-simple" /></svg>
+          <h3>Simple pour tout le monde</h3>
+          <p>De grands boutons, des textes courts, pas de jargon. Un assistant pose les questions une par une, et l’accueil résume tout en un coup d’œil.</p>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band band-night" id="google">
+  <div class="wrap cols">
+    <p class="label">Quitter Google Photos</p>
+    <div class="body">
+      <h2 class="sec-title">Vos souvenirs retrouvent leur date et leur lieu.</h2>
+      <p class="sec-intro">Quand vous récupérez vos photos chez Google, avec Google Takeout, la date, le lieu et la description de chacune arrivent dans un fichier à part. SafeLoc les réinscrit dans la photo, la vidéo ou le son, puis range le tout dans vos stockages.</p>
+
+      <div class="meta-demo">
+        <div class="meta-side">
+          <p class="meta-cap">Ce que Google vous remet</p>
+          <div class="file">
+            <p class="file-name">IMG_2041.jpg</p>
+            <p class="file-note">La photo, sans sa date ni son lieu</p>
+          </div>
+          <div class="file">
+            <p class="file-name">IMG_2041.jpg.supplemental-metadata.json</p>
+            <p class="file-note">La date, le lieu et la description, à part</p>
+          </div>
+        </div>
+        <svg class="meta-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-arrow" /></svg>
+        <div class="meta-side">
+          <p class="meta-cap">Ce que SafeLoc range chez vous</p>
+          <div class="file file-rich">
+            <p class="file-name">IMG_2041.jpg</p>
+            <dl>
+              <dt>Date</dt>
+              <dd>14 juillet 2019, 16 h 32</dd>
+              <dt>Lieu</dt>
+              <dd>46,503° N, 6,687° E (Lutry)</dd>
+              <dt>Légende</dt>
+              <dd>Pique-nique avec les cousins</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+
+      <ul class="meta-notes">
+        <li>Photos JPEG, vidéos MP4, MOV et 3GP, sons M4A et MP3&nbsp;: les informations sont inscrites dans le fichier lui-même.</li>
+        <li>Les autres formats sont copiés intacts, datés de leur prise de vue, avec leur fichier d’informations à côté.</li>
+        <li>L’image et le son ne sont jamais réencodés, et votre export d’origine n’est pas modifié.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="securite">
+  <div class="wrap cols">
+    <p class="label">Sécurité</p>
+    <div class="body">
+      <h2 class="sec-title">Ce qui quitte votre appareil, et ce qui n’en sort jamais.</h2>
+      <div class="sec-grid">
+        <div class="sec-text">
+          <p>SafeLoc n’a pas de serveur de fichiers. Vos copies vont directement de votre appareil à vos disques. Le compte sert à vous identifier et, si vous le voulez bien, à retrouver vos réglages sur un autre appareil.</p>
+          <p><a href="confidentialite.html">Lire la politique de confidentialité</a></p>
+        </div>
+        <div class="table-scroll">
+          <table class="leaves">
+            <thead>
+              <tr>
+                <th scope="col">Donnée</th>
+                <th scope="col">Envoyée à nos serveurs&nbsp;?</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Vos fichiers</th>
+                <td><span class="verdict verdict-never">Jamais</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Les noms de vos fichiers</th>
+                <td><span class="verdict verdict-never">Jamais</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Les mots de passe de vos disques du réseau</th>
+                <td><span class="verdict verdict-never">Jamais lisibles</span><small>Sur Android, une copie chiffrée peut partir avec la liste ci-dessous&nbsp;: seul votre téléphone sait la lire.</small></td>
+              </tr>
+              <tr>
+                <th scope="row">La liste de vos stockages et de vos sauvegardes</th>
+                <td><span class="verdict verdict-opt">Sauf refus de votre part</span><small>Vous pouvez la garder plutôt sur un de vos stockages&nbsp;: rien n’est alors envoyé.</small></td>
+              </tr>
+              <tr>
+                <th scope="row">Votre adresse <span class="nb">e-mail</span></th>
+                <td><span class="verdict verdict-yes">Oui</span><small>Elle sert à vous connecter.</small></td>
+              </tr>
+              <tr>
+                <th scope="row">Rapports d’erreur techniques</th>
+                <td><span class="verdict verdict-opt">Sauf refus de votre part</span><small>Un réglage les désactive.</small></td>
+              </tr>
+              <tr>
+                <th scope="row">Quelques nombres d’utilisation</th>
+                <td><span class="verdict verdict-opt">Sauf refus de votre part</span><small>Un réglage les désactive.</small></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band band-card" id="telecharger">
+  <div class="wrap cols">
+    <p class="label">Télécharger</p>
+    <div class="body">
+      <h2 class="sec-title">Une version pour chacun de vos appareils.</h2>
+      <p class="sec-intro">Le même compte et la même présentation partout. Vos stockages, eux, restent là où vous les avez mis.</p>
+      <div class="dl-grid" data-downloads data-yours="Votre appareil">
+        <article class="dl-card" data-platform="windows">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-monitor" /></svg>
+          <h3>Windows</h3>
+          <p class="dl-req">Windows 10 ou 11, 64 bits</p>
+          <div class="dl-action"><p class="dl-soon">Bientôt disponible</p></div>
+        </article>
+        <article class="dl-card" data-platform="mac">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-laptop" /></svg>
+          <h3>Mac</h3>
+          <p class="dl-req">macOS 12 (Monterey) ou plus récent, puce Apple ou Intel</p>
+          <div class="dl-action"><p class="dl-soon">Bientôt disponible</p></div>
+        </article>
+        <article class="dl-card" data-platform="linux">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-terminal" /></svg>
+          <h3>Linux</h3>
+          <p class="dl-req">Fichier AppImage, 64 bits</p>
+          <div class="dl-action"><p class="dl-soon">Bientôt disponible</p></div>
+        </article>
+        <article class="dl-card" data-platform="android">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-phone" /></svg>
+          <h3>Android</h3>
+          <p class="dl-req">Android 8 ou plus récent</p>
+          <div class="dl-action"><p class="dl-soon">Bientôt sur Google Play</p></div>
+        </article>
+        <article class="dl-card" data-platform="ios">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-devices" /></svg>
+          <h3>iPhone et iPad</h3>
+          <p class="dl-req">iOS ou iPadOS 16 ou plus récent</p>
+          <div class="dl-action"><p class="dl-soon">Bientôt sur l’App Store</p></div>
+        </article>
+        <article class="dl-card" data-platform="web">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-browser" /></svg>
+          <h3>Dans le navigateur</h3>
+          <p class="dl-req">Rien à installer. Complet avec Chrome ou Edge sur ordinateur.</p>
+          <div class="dl-action"><a class="btn btn-quiet" href="app/">Ouvrir l’application</a></div>
+        </article>
+      </div>
+      <p class="dl-foot"><span>Version 1.0.18</span></p>
+      <div class="compare-wrap table-scroll">
+        <table class="compare">
+          <caption>
+            Ce que permet chaque version
+          </caption>
+          <thead>
+            <tr>
+              <th scope="col"></th>
+              <th scope="col">Ordinateur</th>
+              <th scope="col">Android</th>
+              <th scope="col">iPhone et iPad</th>
+              <th scope="col">Navigateur</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Dossiers de l’appareil, disques externes, NAS</th>
+              <td><span class="yes">Oui</span></td>
+              <td><span class="yes">Oui</span></td>
+              <td><span class="yes">Oui</span>, par l’app Fichiers</td>
+              <td>Avec Chrome ou Edge sur ordinateur</td>
+            </tr>
+            <tr>
+              <th scope="row">Sauvegarde automatique</th>
+              <td><span class="yes">Oui</span>, même fenêtre fermée</td>
+              <td>Tant que l’application est ouverte</td>
+              <td>Tant que l’application est ouverte</td>
+              <td>Tant que l’onglet est ouvert</td>
+            </tr>
+            <tr>
+              <th scope="row">Double copie, vérification</th>
+              <td><span class="yes">Oui</span></td>
+              <td><span class="yes">Oui</span></td>
+              <td><span class="yes">Oui</span></td>
+              <td><span class="yes">Oui</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Photos de l’appareil</th>
+              <td>Dossiers d’images</td>
+              <td>Vos albums, à cocher</td>
+              <td>À ajouter à la main</td>
+              <td>À ajouter à la main</td>
+            </tr>
+            <tr>
+              <th scope="row">Effacer les originaux sauvegardés, avec votre accord</th>
+              <td>Dossiers</td>
+              <td>Dossiers, et photos dès Android 11</td>
+              <td>Dossiers</td>
+              <td>Dossiers, avec Chrome ou Edge sur ordinateur</td>
+            </tr>
+            <tr>
+              <th scope="row">Connexion</th>
+              <td>E-mail</td>
+              <td>E-mail ou Google</td>
+              <td>E-mail</td>
+              <td>E-mail ou Google</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="questions">
+  <div class="wrap cols">
+    <p class="label">Questions</p>
+    <div class="body">
+      <h2 class="sec-title">Ce que l’on nous demande souvent.</h2>
+      <div class="faq">
+        <details>
+          <summary>SafeLoc est-il vraiment gratuit&nbsp;?</summary>
+          <p>Oui. Il n’y a ni abonnement ni publicité. Vous utilisez vos propres disques&nbsp;: SafeLoc n’a aucun espace de stockage à vous louer.</p>
+        </details>
+        <details>
+          <summary>Où sont mes fichiers&nbsp;?</summary>
+          <p>Uniquement là où vous les avez mis&nbsp;: dans les dossiers et sur les disques que vous avez choisis. SafeLoc ne les envoie nulle part ailleurs.</p>
+        </details>
+        <details>
+          <summary>Que se passe-t-il si un disque tombe en panne&nbsp;?</summary>
+          <p>Si vous avez choisi deux stockages, vos fichiers sont encore sur l’autre. Branchez un disque neuf puis, dans «&nbsp;Stockages&nbsp;», choisissez «&nbsp;Remplacer ce disque&nbsp;»&nbsp;: SafeLoc y recopie tout à partir de la copie restante et vérifie chaque fichier.</p>
+        </details>
+        <details>
+          <summary>Puis-je lire mes fichiers sans SafeLoc&nbsp;?</summary>
+          <p>Oui&nbsp;: ce sont vos fichiers, tels quels, dans leurs dossiers. N’importe quel ordinateur peut les ouvrir.</p>
+        </details>
+        <details>
+          <summary>SafeLoc fonctionne-t-il sans Internet&nbsp;?</summary>
+          <p>Oui. Internet sert à créer votre compte et à vous connecter. Ensuite, les sauvegardes se font entre votre appareil et vos disques, connexion ou pas.</p>
+        </details>
+        <details>
+          <summary>Je me connecte avec Google. Et sur mes autres appareils&nbsp;?</summary>
+          <p>C’est le même compte partout. Sur Android et dans le navigateur, touchez «&nbsp;Continuer avec Google&nbsp;». Sur ordinateur et sur iPhone, choisissez une fois un mot de passe propre à SafeLoc&nbsp;: l’application vous envoie le lien par e-mail. <a href="aide.html#compte-google">Les étapes</a> sont dans l’aide.</p>
+        </details>
+        <details>
+          <summary>Et si je réinstalle l’application&nbsp;?</summary>
+          <p>Reconnectez-vous avec le même compte&nbsp;: vos stockages et vos sauvegardes reviennent. Il reste à confirmer l’accès à vos dossiers. Les réglages qui servent à effacer des fichiers, eux, attendent votre accord avant de reprendre.</p>
+        </details>
+        <details>
+          <summary>Comment utiliser mon NAS&nbsp;?</summary>
+          <p>Sur Android, SafeLoc cherche lui-même les disques de votre Wi-Fi&nbsp;: touchez le vôtre, donnez son nom d’utilisateur et son mot de passe, choisissez le dossier partagé. Sur les autres appareils, reliez d’abord le NAS comme un lecteur réseau. <a href="aide.html#nas">La marche à suivre pour chaque appareil</a> est dans l’aide.</p>
+        </details>
+        <details>
+          <summary>Et les photos de mon téléphone Android&nbsp;?</summary>
+          <p>Choisissez «&nbsp;Mes photos et vidéos&nbsp;»&nbsp;: SafeLoc trouve vos albums — appareil photo, WhatsApp, captures d’écran — et il suffit de cocher ceux à sauvegarder. Vos photos restent sur le téléphone&nbsp;: SafeLoc en fait une copie. Pour gagner de la place, il peut ensuite vous proposer de les effacer du téléphone, dès Android 11&nbsp;: SafeLoc, puis Android, vous demandent votre accord à chaque fois.</p>
+        </details>
+        <details>
+          <summary>Et les photos de mon iPhone&nbsp;?</summary>
+          <p>Sur iPhone, SafeLoc sauvegarde les dossiers de l’app Fichiers&nbsp;: l’iPhone lui-même, iCloud Drive, une clé USB, un NAS. Les photos de la photothèque s’ajoutent à la main, avec «&nbsp;Ajouter des fichiers&nbsp;»&nbsp;; l’iPhone peut alors en donner une copie convertie&nbsp;: gardez l’original dans Photos. Leur sauvegarde automatique n’existe pas encore.</p>
+        </details>
+        <details>
+          <summary>Qui peut voir un stockage que je partage&nbsp;?</summary>
+          <p>Seulement les personnes dont vous avez saisi l’adresse e-mail, et à condition qu’elles aient accès au disque&nbsp;: un NAS familial, par exemple.</p>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band band-night">
+  <div class="wrap closing">
+    <h2>Vos souvenirs méritent mieux qu’un seul disque.</h2>
+    <p>Installez SafeLoc, branchez un disque, et laissez la première sauvegarde se faire.</p>
+    <a class="btn btn-accent" href="#telecharger">Télécharger SafeLoc</a>
+  </div>
+</section>
+
+    </main>
+
+    <footer class="foot">
+      <div class="wrap foot-grid">
+        <div class="foot-brand">
+          <a class="brand" href="./" aria-label="SafeLoc, page d’accueil">
+            <img src="assets/mark-96.png" width="40" height="40" alt="" loading="lazy" />
+            <span class="brand-name">Safe<b>Loc</b></span>
+          </a>
+          <p>Vos fichiers, chez vous. Sauvegardes locales, en double exemplaire, sans cloud.</p>
+        </div>
+        <nav class="foot-nav" aria-label="L’application">
+          <h2>L’application</h2>
+          <ul>
+            <li><a href="./#telecharger">Télécharger</a></li>
+            <li><a href="app/">Ouvrir l’application web</a></li>
+            <li><a href="demos.html">Démos</a></li>
+            <li><a href="aide.html">Aide</a></li>
+          </ul>
+        </nav>
+        <nav class="foot-nav" aria-label="Informations">
+          <h2>Informations</h2>
+          <ul>
+            <li><a href="confidentialite.html">Politique de confidentialité</a></li>
+            <li><a href="supprimer-compte.html">Supprimer son compte</a></li>
+            <li><a href="aide.html#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="foot-lang">
+          <h2>Langue</h2>
+          <ul>
+            <li><a href="en/" lang="en" hreflang="en">English</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="wrap foot-fine">
+        <p>Ce site ne dépose aucun cookie, ne mesure pas votre visite et ne charge rien depuis un autre site.</p>
+        <p>SafeLoc 1.0.18 — Laurent Leuba</p>
+      </div>
+    </footer>
+    <script src="assets/site.js" defer></script>
+    <script src="assets/demo-index-fr.js" defer></script>
+    <script src="assets/demo.js" defer></script>
+  </body>
+</html>

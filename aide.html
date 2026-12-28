@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aide — SafeLoc</title>
+    <meta name="description" content="Faire sa première sauvegarde avec SafeLoc, la modifier, réinstaller l’application, relier un NAS, quitter Google Photos, partager un stockage." />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="theme-color" content="#03182d" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="canonical" href="https://www.safeloc.ch/aide.html" />
+    <link rel="alternate" hreflang="fr" href="https://www.safeloc.ch/aide.html" />
+    <link rel="alternate" hreflang="en" href="https://www.safeloc.ch/en/help.html" />
+    <link rel="alternate" hreflang="x-default" href="https://www.safeloc.ch/aide.html" />
+    <link rel="icon" type="image/png" href="assets/favicon-48.png" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+    <link rel="preload" as="font" type="font/woff2" href="assets/fonts/besley-latin-wght-normal.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="assets/fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2" crossorigin />
+
+    <link rel="stylesheet" href="assets/site.css" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="SafeLoc" />
+    <meta property="og:title" content="Aide — SafeLoc" />
+    <meta property="og:description" content="Faire sa première sauvegarde avec SafeLoc, la modifier, réinstaller l’application, relier un NAS, quitter Google Photos, partager un stockage." />
+    <meta property="og:url" content="https://www.safeloc.ch/aide.html" />
+    <meta property="og:locale" content="fr_CH" />
+    <meta property="og:image" content="https://www.safeloc.ch/assets/partage-fr.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+  </head>
+  <body class="page-help">
+    <a class="skip" href="#contenu">Aller au contenu</a>
+<svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true" focusable="false" width="0" height="0">
+  <defs>
+    <g id="i-auto"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.3V12l3.2 2.1"/></g>
+    <g id="i-two"><ellipse cx="7" cy="7.2" rx="4" ry="1.8"/><path d="M3 7.2v9.6c0 1 1.8 1.8 4 1.8s4-.8 4-1.8V7.2"/><path d="M3 12c0 1 1.8 1.8 4 1.8s4-.8 4-1.8"/><ellipse cx="17" cy="7.2" rx="4" ry="1.8"/><path d="M13 7.2v9.6c0 1 1.8 1.8 4 1.8s4-.8 4-1.8V7.2"/><path d="M13 12c0 1 1.8 1.8 4 1.8s4-.8 4-1.8"/></g>
+    <g id="i-check"><path d="M12 3l7 2.8v5.4c0 4.4-2.9 7.9-7 9.3-4.1-1.4-7-4.9-7-9.3V5.8L12 3z"/><path d="M8.8 12.2l2.3 2.3 4.2-4.6"/></g>
+    <g id="i-lock"><rect x="5" y="10.5" width="14" height="10" rx="2.2"/><path d="M8.2 10.5V8a3.8 3.8 0 017.6 0v2.5"/><path d="M12 14.5v2.2"/></g>
+    <g id="i-file"><path d="M7 3h7l4 4v13a1 1 0 01-1 1H7a1 1 0 01-1-1V4a1 1 0 011-1z"/><path d="M14 3v4h4"/><path d="M9 12.5h6M9 16h6"/></g>
+    <g id="i-copies"><rect x="8.5" y="8.5" width="11.5" height="12" rx="2"/><path d="M5.5 15.5A1.5 1.5 0 014 14V5.5A1.5 1.5 0 015.5 4H14a1.5 1.5 0 011.5 1.5"/></g>
+    <g id="i-edit"><path d="M4 20l1.1-4.4L15.8 4.9a1.9 1.9 0 012.7 0l.6.6a1.9 1.9 0 010 2.7L8.4 18.9 4 20z"/><path d="M13.8 6.9l3.3 3.3"/></g>
+    <g id="i-trash"><path d="M4.5 7h15M9.5 7V4.8a1 1 0 011-1h3a1 1 0 011 1V7"/><path d="M6.5 7l.8 12.2a1.5 1.5 0 001.5 1.4h6.4a1.5 1.5 0 001.5-1.4L17.5 7"/><path d="M10.2 11v5.5M13.8 11v5.5"/></g>
+    <g id="i-nas"><rect x="4" y="13" width="16" height="7" rx="1.8"/><path d="M7.5 16.5h.01M11 16.5h5.5"/><path d="M8.6 9.6a4.8 4.8 0 016.8 0M6 6.9a8.6 8.6 0 0112 0"/></g>
+    <g id="i-space"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5V12h8.5"/></g>
+    <g id="i-share"><circle cx="9" cy="8.5" r="3.2"/><path d="M3 19.5c.6-3.2 3-5 6-5s5.4 1.8 6 5"/><circle cx="17" cy="9.5" r="2.4"/><path d="M16.6 14.6c2.3.3 3.9 1.8 4.4 4.4"/></g>
+    <g id="i-simple"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 14c.9 1.3 2.1 2 3.5 2s2.6-.7 3.5-2"/><path d="M9 9.7v.6M15 9.7v.6"/></g>
+    <g id="i-monitor"><rect x="3" y="4" width="18" height="12" rx="1.8"/><path d="M9 20h6M12 16v4"/></g>
+    <g id="i-laptop"><rect x="5" y="5" width="14" height="10" rx="1.5"/><path d="M2.5 18.5h19l-1.6-3.5H4.1l-1.6 3.5z"/></g>
+    <g id="i-terminal"><rect x="3" y="4.5" width="18" height="15" rx="2"/><path d="M7 10l3 2.5L7 15M12.5 15H17"/></g>
+    <g id="i-phone"><rect x="7" y="2.8" width="10" height="18.4" rx="2.2"/><path d="M11 18.2h2"/></g>
+    <g id="i-devices"><rect x="2.5" y="4" width="11" height="16" rx="1.8"/><rect x="15.5" y="8" width="6" height="12" rx="1.4"/></g>
+    <g id="i-browser"><rect x="3" y="4.5" width="18" height="15" rx="2"/><path d="M3 9h18"/><path d="M6 6.8h.01M8.5 6.8h.01"/></g>
+    <g id="i-arrow"><path d="M4 12h15M13.5 6.5L19 12l-5.5 5.5"/></g>
+    <g id="i-photo"><rect x="3.5" y="5" width="17" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M4 17l5-4.5 3.5 3 3-2.5 4.5 4"/></g>
+    <g id="i-video"><rect x="3.5" y="6" width="12.5" height="12" rx="2"/><path d="M16 10.5l4.5-2.5v8L16 13.5"/></g>
+  </defs>
+</svg>
+
+    <header class="top">
+      <div class="wrap top-row">
+        <a class="brand" href="./" aria-label="SafeLoc, page d’accueil">
+          <img src="assets/mark-96.png" width="40" height="40" alt="" />
+          <span class="brand-name">Safe<b>Loc</b></span>
+        </a>
+        <nav class="top-nav" aria-label="Navigation principale">
+          <a href="./#principe">Le principe</a>
+          <a href="./#fonctions">Fonctions</a>
+          <a href="./#securite">Sécurité</a>
+          <a href="demos.html">Démos</a>
+          <a href="aide.html">Aide</a>
+        </nav>
+        <a class="top-lang" href="en/help.html" lang="en" hreflang="en">English</a>
+        <a class="btn btn-accent top-cta" href="./#telecharger">Télécharger</a>
+      </div>
+    </header>
+
+    <main id="contenu">
+<section class="doc-head">
+  <div class="wrap">
+    <h1>Aide</h1>
+    <p>Les gestes essentiels, pas à pas. Rien de technique&nbsp;: si vous savez brancher un disque, vous savez utiliser SafeLoc.</p>
+  </div>
+</section>
+<div class="doc">
+  <div class="wrap doc-grid">
+      <nav class="doc-toc" aria-label="Sur cette page">
+        <h2>Sur cette page</h2>
+        <ol>
+          <li><a href="#premiere-sauvegarde">Votre première sauvegarde</a></li>
+          <li><a href="#installer">Installer sur Mac, Windows ou Linux</a></li>
+          <li><a href="#nouvelle-version">Installer une nouvelle version</a></li>
+          <li><a href="#modifier">Changer une sauvegarde</a></li>
+          <li><a href="#liberer">Libérer de la place sur le téléphone (Android 11 et plus)</a></li>
+          <li><a href="#doublons">Éviter les doublons</a></li>
+          <li><a href="#reinstaller">Réinstaller SafeLoc</a></li>
+          <li><a href="#nouvel-appareil">Téléphone ou ordinateur changé, perdu ou en panne</a></li>
+          <li><a href="#compte-google">Se connecter avec un compte Google</a></li>
+          <li><a href="#nas">Relier un NAS ou un disque du réseau</a></li>
+          <li><a href="#drive">Un dossier Google Drive, vu de l’ordinateur</a></li>
+          <li><a href="#google">Récupérer ses photos de Google</a></li>
+          <li><a href="#partage">Partager un stockage avec vos proches</a></li>
+          <li><a href="#medias">Regarder ses photos et ses vidéos</a></li>
+          <li><a href="#hors-ligne">Voir ses fichiers loin de chez soi, sans connexion</a></li>
+          <li><a href="#fichiers">Retrouver et ranger ses fichiers</a></li>
+          <li><a href="#corbeille">Récupérer un fichier supprimé ou remplacé</a></li>
+          <li><a href="#place">Retrouver de la place</a></li>
+          <li><a href="#deux-copies">Deux copies qui se surveillent</a></li>
+          <li><a href="#panne">Si un disque tombe en panne</a></li>
+          <li><a href="#contact">Nous écrire</a></li>
+        </ol>
+      </nav>
+      <div class="prose">
+<h2 id="premiere-sauvegarde">Votre première sauvegarde</h2>
+<ol class="guide-steps">
+  <li>
+    <div>
+      <h3>Installez SafeLoc et créez votre compte</h3>
+      <p><a href="./#telecharger">Téléchargez la version faite pour votre appareil</a>, ouvrez-la, puis créez un compte avec votre adresse e-mail.</p>
+    </div>
+  </li>
+  <li>
+    <div>
+      <h3>Branchez le disque qui recevra vos copies</h3>
+      <p>Un disque externe, une clé USB ou un NAS. Un simple dossier de l’ordinateur convient aussi pour essayer.</p>
+    </div>
+  </li>
+  <li>
+    <div>
+      <h3>Appuyez sur «&nbsp;Sauvegarder&nbsp;»</h3>
+      <p>L’assistant pose trois questions&nbsp;: quel dossier protéger, sur quel stockage le copier, et quand. Vous pouvez choisir un second stockage&nbsp;: la sauvegarde devient double, et plus sûre. «&nbsp;Continuer&nbsp;» mène à la question suivante, «&nbsp;Retour&nbsp;» à la précédente. Si vous n’avez pas encore déclaré de stockage, il vous propose d’en ajouter un.</p>
+    </div>
+  </li>
+  <li>
+    <div>
+      <h3>Laissez la première copie se faire</h3>
+      <p>Elle peut être longue s’il y a beaucoup de photos. La progression s’affiche en haut de l’écran, et vous pouvez continuer à utiliser l’application.</p>
+    </div>
+  </li>
+  <li>
+    <div>
+      <h3>Vérifiez dans «&nbsp;Visionner&nbsp;»</h3>
+      <p>Vos photos et vos vidéos y sont, avec leurs aperçus&nbsp;; touchez «&nbsp;Documents&nbsp;» pour voir aussi vos papiers. Les fois suivantes, seuls les fichiers nouveaux ou modifiés seront copiés.</p>
+    </div>
+  </li>
+</ol>
+<div class="callout">
+  <p><strong>Un conseil&nbsp;:</strong> choisissez deux stockages plutôt qu’un. Deux disques ne tombent presque jamais en panne le même jour. Prenez deux disques différents&nbsp;: deux dossiers du même disque se perdraient ensemble.</p>
+</div>
+
+<h2 id="installer">Installer sur Mac, Windows ou Linux</h2>
+<p>La version pour ordinateur ne porte pas encore la signature d’Apple ni celle de Microsoft. Le système vous met donc en garde au premier lancement de chaque version&nbsp;:</p>
+<ul>
+  <li><strong>Mac.</strong> Faites glisser SafeLoc dans «&nbsp;Applications&nbsp;». Ouvrez-la, puis refermez l’avertissement. Dans «&nbsp;Réglages Système&nbsp;» (ou «&nbsp;Préférences Système&nbsp;»), «&nbsp;Confidentialité et sécurité&nbsp;», cliquez «&nbsp;Ouvrir quand même&nbsp;».</li>
+  <li><strong>Windows.</strong> Sur l’écran bleu, cliquez «&nbsp;Informations complémentaires&nbsp;», puis «&nbsp;Exécuter quand même&nbsp;».</li>
+  <li><strong>Linux.</strong> Le fichier est une AppImage. Rendez-la exécutable (clic droit, «&nbsp;Propriétés&nbsp;», «&nbsp;Autoriser l’exécution&nbsp;», ou <code>chmod +x SafeLoc-*.AppImage</code>), puis ouvrez-la. Si rien ne s’ouvre, installez le paquet «&nbsp;fuse3&nbsp;» de votre système, puis réessayez.</li>
+</ul>
+<p>Sur ordinateur, vous pouvez agrandir le texte&nbsp;: appuyez sur Ctrl et + (Cmd et + sur Mac). Ctrl et - le réduit, Ctrl et 0 remet la taille normale.</p>
+
+<h2 id="nouvelle-version">Installer une nouvelle version</h2>
+<p>Quand une nouvelle version existe, SafeLoc vous le dit à l’ouverture. Vous avez le choix&nbsp;:</p>
+<ul>
+  <li><strong>Installer.</strong> Sur Android, Google Play fait tout, puis SafeLoc se rouvre. Sur iPhone et iPad, la boutique s’ouvre&nbsp;: appuyez sur «&nbsp;Mettre à jour&nbsp;». Sur ordinateur, le téléchargement s’ouvre dans votre navigateur, et SafeLoc vous montre les derniers gestes.</li>
+  <li><strong>Ignorer.</strong> SafeLoc n’en parle plus jusqu’à la version suivante. Vous pouvez toujours l’installer plus tard, dans «&nbsp;Réglages&nbsp;», «&nbsp;À propos&nbsp;».</li>
+</ul>
+<p>Vos sauvegardes, vos stockages et vos réglages sont conservés.</p>
+
+<h2 id="modifier">Changer une sauvegarde</h2>
+<p>Dans «&nbsp;Sauvegardes&nbsp;», chaque sauvegarde est résumée en quelques pastilles (active, fichiers sécurisés, dernière copie, auto ou manuel)&nbsp;: touchez-la pour l’ouvrir, puis «&nbsp;Modifier&nbsp;». Son nom, ce qu’elle copie, où et quand&nbsp;: tout se change là.</p>
+<p>La pastille des fichiers sécurisés est <strong>vert clair</strong> quand ils sont sur un stockage, <strong>vert foncé</strong> quand ils sont sur deux, et orange s’il en manque. «&nbsp;Simple&nbsp;» ou «&nbsp;double&nbsp;» est aussi écrit en toutes lettres.</p>
+<p>Pour ajouter, changer ou enlever un stockage, touchez «&nbsp;Modifier&nbsp;» et cochez un ou deux stockages. SafeLoc propose aussitôt de copier vos fichiers sur le nouveau. Enlever un stockage n’efface pas les copies qui s’y trouvent.</p>
+<p>Pour sauvegarder un autre dossier, touchez «&nbsp;Modifier&nbsp;»&nbsp;: cochez ce que la sauvegarde doit contenir, décochez le reste. Les copies déjà faites restent dans vos stockages. Si vous changez d’avis, cochez à nouveau la source.</p>
+<p>Un dossier ou un album déjà sauvegardé ailleurs est signalé, et n’est pas coché d’avance.</p>
+
+<h2 id="liberer">Libérer de la place sur le téléphone (Android 11 et plus)</h2>
+<p>Dans une sauvegarde de photos, activez «&nbsp;Effacer du téléphone après la sauvegarde&nbsp;». Ce réglage est éteint au départ.</p>
+<p>SafeLoc ne propose que les photos et les vidéos à l’abri sur tous les stockages de toutes les sauvegardes qui les contiennent. Il relit d’abord chaque copie. Rien ne s’efface sans votre accord. Vous choisissez quand SafeLoc vous le demande&nbsp;:</p>
+<ul>
+  <li><strong>Auto</strong>&nbsp;: juste après chaque sauvegarde, la demande s’ouvre toute seule, et vous confirmez.</li>
+  <li><strong>Manu</strong>&nbsp;: quand vous voulez. Touchez «&nbsp;Libérer de la place…&nbsp;» dans le Statut de l’accueil, puis confirmez.</li>
+</ul>
+<p>Les photos vont dans la corbeille du téléphone, où vous pouvez les récupérer pendant 30 jours environ. Ensuite, il ne reste que vos copies&nbsp;: gardez-en deux. Si Google Photos synchronise votre téléphone, elles peuvent aussi y disparaître.</p>
+
+<h2 id="doublons">Éviter les doublons</h2>
+<p>Avant de copier, SafeLoc regarde ce que contient le stockage. Si des fichiers y sont déjà, dans un autre dossier, il s’arrête et vous demande quoi faire. Rien n’est copié deux fois sans votre accord.</p>
+<p>Il vous prévient aussi quand un dossier est déjà sauvegardé sur un autre stockage. C’est utile si vous voulez une copie de plus&nbsp;; sinon, annulez.</p>
+
+<h2 id="reinstaller">Réinstaller SafeLoc</h2>
+<p>Connectez-vous avec le même compte&nbsp;: vos stockages et vos sauvegardes reviennent. Le système a oublié vos autorisations en désinstallant l’application&nbsp;; SafeLoc vous montre les dossiers à confirmer, un par un.</p>
+<p>«&nbsp;Libérer de l’espace sur la source&nbsp;» efface des fichiers&nbsp;: ce réglage ne reprend jamais tout seul. SafeLoc vous explique ce qu’il fait et vous demande si vous voulez le garder.</p>
+<p>Si vous avez choisi de garder vos réglages «&nbsp;Sur cet appareil seulement&nbsp;», ils partent avec l’application&nbsp;: il faut alors recréer les sauvegardes. Vos fichiers sauvegardés, eux, ne bougent pas.</p>
+<p>Avec plusieurs appareils sur le même compte&nbsp;: une sauvegarde supprimée ou un stockage retiré sur l’un l’est aussi sur les autres, à leur prochaine ouverture. Un stockage reste tant qu’une sauvegarde s’en sert. Vos fichiers ne sont pas touchés.</p>
+
+<h2 id="nouvel-appareil">Téléphone ou ordinateur changé, perdu ou en panne</h2>
+<p>Vos fichiers sauvegardés sont toujours sur vos stockages. Pour les remettre sur le nouvel appareil&nbsp;:</p>
+<ol>
+  <li>Installez SafeLoc et connectez-vous avec le même compte.</li>
+  <li>Branchez votre disque, ou connectez-vous au Wi-Fi de votre NAS. Dans «&nbsp;Stockages&nbsp;», ouvrez le stockage et touchez «&nbsp;Relier&nbsp;» si SafeLoc le demande.</li>
+  <li>Touchez «&nbsp;Ouvrir&nbsp;», puis «&nbsp;Tout récupérer…&nbsp;», et choisissez un nouveau dossier de l’appareil.</li>
+</ol>
+<p>Le stockage garde tous ses fichiers. Pour n’en reprendre que quelques-uns, cochez-les, puis touchez «&nbsp;Télécharger&nbsp;». Sur iPhone et iPad, les photos arrivent dans l’app Fichiers, pas dans l’app Photos. Dans un navigateur qui ne sait pas choisir un dossier, installez l’application.</p>
+
+<h2 id="compte-google">Se connecter avec un compte Google</h2>
+<p>Sur Android et dans le navigateur, touchez «&nbsp;Continuer avec Google&nbsp;».</p>
+<p>Sur ordinateur et sur iPhone, ce n’est pas encore possible. Votre compte reste le même, mais il lui faut un mot de passe propre à SafeLoc&nbsp;:</p>
+<ol>
+  <li>Sur l’écran de connexion, choisissez «&nbsp;Mot de passe oublié&nbsp;?&nbsp;».</li>
+  <li>Saisissez votre adresse Gmail. Vous recevez un e-mail avec un lien.</li>
+  <li>Choisissez un nouveau mot de passe. N’utilisez pas celui de votre compte Google.</li>
+</ol>
+<p>Sur Android, vous continuez avec Google comme avant.</p>
+<p>Quand vous changez de mot de passe, SafeLoc peut se déconnecter sur vos autres appareils. Il vous le dit à l’écran. Reconnectez-vous&nbsp;: vos sauvegardes automatiques s’arrêtent en attendant.</p>
+
+<h2 id="nas">Relier un NAS ou un disque du réseau</h2>
+<p>SafeLoc utilise le NAS comme un dossier ordinaire. Il faut donc d’abord le relier à votre appareil, une fois pour toutes.</p>
+<h3>Sur Windows</h3>
+<p>Ouvrez l’Explorateur de fichiers, «&nbsp;Ce PC&nbsp;», puis «&nbsp;Connecter un lecteur réseau&nbsp;». Saisissez l’adresse du partage, par exemple <code>\\nom-du-nas\photos</code>. Dans SafeLoc, ajoutez ensuite un stockage et choisissez ce lecteur.</p>
+<h3>Sur Mac</h3>
+<p>Dans le Finder, menu «&nbsp;Aller&nbsp;», «&nbsp;Se connecter au serveur&nbsp;». Saisissez <code>smb://nom-du-nas/photos</code>. Dans SafeLoc, ajoutez ensuite un stockage et choisissez ce volume.</p>
+<h3>Sur iPhone et iPad</h3>
+<p>Ouvrez l’app Fichiers, touchez le bouton «&nbsp;…&nbsp;», puis «&nbsp;Se connecter au serveur&nbsp;», et saisissez <code>smb://nom-du-nas</code>. Dans SafeLoc, ajoutez un stockage et choisissez un dossier de ce serveur.</p>
+<h3>Sur Android</h3>
+<p>Dans «&nbsp;Ajouter un stockage&nbsp;», choisissez «&nbsp;NAS ou disque réseau&nbsp;»&nbsp;: SafeLoc cherche les disques de votre Wi-Fi pendant une dizaine de secondes. Touchez le vôtre, saisissez le nom d’utilisateur et le mot de passe du NAS, puis touchez le dossier partagé. Si le NAS n’apparaît pas, «&nbsp;Saisir l’adresse à la main&nbsp;» permet de l’indiquer. Sur Android 17 et plus récent, le téléphone demande si SafeLoc peut accéder aux appareils du réseau&nbsp;: touchez «&nbsp;Autoriser&nbsp;». Le téléphone doit être sur le même Wi-Fi&nbsp;; seul ce téléphone peut relire le mot de passe.</p>
+
+<h2 id="drive">Un dossier Google Drive, vu de l’ordinateur</h2>
+<p>Vous avez choisi un dossier Google Drive depuis votre téléphone et vous voulez le retrouver sur votre ordinateur&nbsp;? Un lien copié depuis le navigateur ne suffit pas&nbsp;: SafeLoc a besoin du dossier lui-même.</p>
+<ol>
+  <li>Installez «&nbsp;Google Drive pour ordinateur&nbsp;» et connectez-vous au même compte Google que sur le téléphone.</li>
+  <li>Dans SafeLoc, ouvrez «&nbsp;Stockages&nbsp;», puis touchez «&nbsp;Actualiser&nbsp;».</li>
+  <li>Ouvrez le stockage, touchez «&nbsp;Relier&nbsp;», puis «&nbsp;Choisir le dossier&nbsp;»&nbsp;: ouvrez Google Drive et choisissez le même dossier.</li>
+</ol>
+<p>À l’inverse, un dossier de l’ordinateur rangé dans OneDrive ou Dropbox se sauvegarde comme les autres. Si certains fichiers sont seulement en ligne, l’ordinateur les télécharge pendant la copie&nbsp;: restez connecté, la première sauvegarde peut être longue.</p>
+
+<h2 id="google">Récupérer ses photos de Google</h2>
+<ol>
+  <li>Sur <strong>takeout.google.com</strong>, demandez l’export de Google Photos. Google prépare une ou plusieurs archives et vous prévient par e-mail.</li>
+  <li>Téléchargez toutes les archives, puis décompressez-les dans un même dossier.</li>
+  <li>Dans SafeLoc, ouvrez «&nbsp;Google Takeout&nbsp;», choisissez ce dossier, puis le stockage de destination.</li>
+  <li>SafeLoc réinscrit la date, le lieu et la description dans chaque photo, vidéo ou son, et relit chaque copie pour la vérifier. Votre export n’est pas modifié.</li>
+  <li>Vous pouvez importer un autre export plus tard, même vers le même dossier&nbsp;: une photo déjà là n’est pas recopiée, et deux photos différentes du même nom sont gardées toutes les deux (la seconde reçoit «&nbsp;(2)&nbsp;» dans son nom).</li>
+</ol>
+
+<h2 id="partage">Partager un stockage avec vos proches</h2>
+<p>Dans «&nbsp;Stockages&nbsp;», ouvrez le stockage puis «&nbsp;Partager&nbsp;». Saisissez l’adresse e-mail de la personne et choisissez ce qu’elle peut faire&nbsp;: consulter seulement, ou consulter et modifier.</p>
+<p>Cette personne doit pouvoir atteindre le disque depuis son propre appareil&nbsp;: un NAS familial, par exemple, ou un disque que vous vous prêtez. Elle se connecte à SafeLoc avec cette adresse, puis ajoute le même dossier comme stockage.</p>
+<p>Plusieurs personnes peuvent sauvegarder sur le même disque. Si un dossier du même nom contient déjà les fichiers de quelqu’un d’autre, SafeLoc vous propose un nouveau dossier&nbsp;: rien n’est remplacé sans votre accord.</p>
+
+<h2 id="medias">Regarder ses photos et ses vidéos</h2>
+<p>L’onglet <strong>«&nbsp;Visionner&nbsp;»</strong> réunit dans une seule galerie les photos et les vidéos de vos stockages, de la plus récente à la plus ancienne. Sur le côté, touchez une année, puis un mois, pour y aller directement. Quand un fichier sauvegardé est encore sur votre appareil, SafeLoc l’ouvre depuis l’appareil&nbsp;: c’est plus rapide. Sinon, il le lit sur votre stockage.</p>
+<p>Touchez une vignette pour voir la photo ou la vidéo en grand. Glissez le doigt vers la gauche ou la droite (ou utilisez les flèches) pour passer à la suivante ou à la précédente&nbsp;; le bouton du haut l’enregistre sur votre appareil.</p>
+<p>Tous vos stockages de sauvegarde sont montrés au départ, et chaque nouveau stockage s’ajoute tout seul. Dans «&nbsp;Paramètres&nbsp;», en bas, «&nbsp;Choisir les stockages&nbsp;» permet d’en décocher. Votre choix est gardé avec vos réglages&nbsp;: si vous les gardez dans votre compte ou sur un stockage, vous le retrouvez après une réinstallation. Quand deux stockages contiennent les mêmes copies (sauvegarde en double exemplaire), chaque photo n’apparaît qu’une fois&nbsp;; la supprimer ici la retire des deux. Si l’un des deux n’est pas branché, il garde son exemplaire&nbsp;: SafeLoc vous le dit avant de supprimer ou de renommer.</p>
+<p>Les photos prises avec un iPhone sont souvent au format HEIC. Quand elles sont dans un dossier, SafeLoc les copie telles quelles. Quand vous les ajoutez depuis la photothèque d’un iPhone ou d’un iPad, avec «&nbsp;Ajouter des fichiers&nbsp;», l’appareil peut en donner une copie convertie, un peu moins fidèle&nbsp;: gardez alors l’original dans Photos. Seuls les iPhone et les iPad (à partir d’iOS 17) savent montrer les photos HEIC. Sur les autres appareils, elles gardent une icône&nbsp;: enregistrez-les pour les ouvrir avec une autre application. Certaines vidéos d’iPhone (format HEVC) ne donnent que le son sur d’autres appareils&nbsp;: SafeLoc vous le dit, et le fichier est intact.</p>
+
+<h2 id="hors-ligne">Voir ses fichiers loin de chez soi, sans connexion</h2>
+<p>SafeLoc peut garder dans l’application une copie de vos fichiers récents. Vous les voyez alors partout, même quand votre disque ou votre NAS n’est pas joignable. Dans l’application installée, c’est actif dès la première ouverture (sur iPhone et iPad, à partir d’iOS 26)&nbsp;; vous pouvez l’éteindre dans «&nbsp;Réglages&nbsp;», «&nbsp;Mode hors ligne&nbsp;». Dans un navigateur, ouvrez «&nbsp;Visionner&nbsp;», puis «&nbsp;Paramètres&nbsp;», appuyez sur «&nbsp;Hors ligne&nbsp;», puis sur «&nbsp;Activer&nbsp;».</p>
+<p>SafeLoc gère la place tout seul. Au départ, il garde tous vos fichiers, les plus récents d’abord, 2 Go au plus, et laisse toujours libres au moins 15 % de la mémoire de l’appareil. Les plus anciennes laissent la place aux nouvelles. Si l’appareil n’a pas assez de place pour ces réglages, SafeLoc affiche la place et le pourcentage qui restent, ce qu’il peut garder au plus, et propose si possible de laisser moins de place libre. En bas de «&nbsp;Visionner&nbsp;», un lien rappelle comment en garder plus. Ces limites se changent dans «&nbsp;Réglages&nbsp;», «&nbsp;Mode hors ligne&nbsp;», ou depuis «&nbsp;Visionner&nbsp;»&nbsp;: ouvrez «&nbsp;Paramètres&nbsp;», puis touchez «&nbsp;Réglages du mode hors ligne&nbsp;».</p>
+<p>Seuls les fichiers déjà copiés sur l’appareil sont visibles au loin&nbsp;: ouvrez SafeLoc chez vous de temps en temps. Les fichiers de plus de 200 Mo restent dans vos stockages. Ces copies servent à regarder vos fichiers&nbsp;: elles ne remplacent pas vos sauvegardes, et elles s’effacent quand vous vous déconnectez.</p>
+
+<h2 id="fichiers">Retrouver et ranger ses fichiers</h2>
+<p>Par défaut, «&nbsp;Visionner&nbsp;» montre les photos et les vidéos. En bas, ouvrez «&nbsp;Paramètres&nbsp;» et touchez les types de fichiers à montrer — Photos, Vidéos, Documents, Musique, Autres&nbsp;: un seul ou plusieurs à la fois — ou, en haut, tapez quelques lettres du nom dans la recherche.</p>
+<p>Touchez un fichier pour l’ouvrir. Les trois points à droite proposent de l’enregistrer sur votre appareil, de le renommer, de le supprimer (il va dans la corbeille) ou de le voir dans son dossier. Pour créer des dossiers ou déplacer des fichiers, allez dans «&nbsp;Stockages&nbsp;» et touchez «&nbsp;Ouvrir&nbsp;».</p>
+<p>Une sauvegarde recopie toujours ce qui se trouve dans sa source. Si vous supprimez, renommez ou déplacez une copie alors que l’original existe encore, la prochaine sauvegarde remet une copie à l’ancienne place, sous l’ancien nom. SafeLoc vous le rappelle au moment de le faire.</p>
+
+<h2 id="corbeille">Récupérer un fichier supprimé ou remplacé</h2>
+<p>Un fichier supprimé depuis SafeLoc va dans la <strong>corbeille</strong> du stockage. Dans «&nbsp;Stockages&nbsp;», touchez «&nbsp;Ouvrir&nbsp;» puis «&nbsp;Corbeille&nbsp;»&nbsp;: le bouton «&nbsp;Restaurer&nbsp;» le remet à sa place. Les éléments y restent 30 jours, puis sont effacés.</p>
+<p>Quand une sauvegarde remplace un fichier par une version plus récente, l’ancienne est gardée. Cochez le fichier, puis «&nbsp;Versions&nbsp;»&nbsp;: vous pouvez télécharger une ancienne version ou la remettre en place. Si le fichier est encore sur votre appareil, la prochaine sauvegarde remettra la version de l’appareil&nbsp;: pour garder l’ancienne, téléchargez-la. SafeLoc garde les cinq dernières, pendant 90 jours.</p>
+<p>Vous avez libéré de la place avec SafeLoc, et un nouveau fichier prend le nom d’un fichier effacé de la source&nbsp;? SafeLoc garde les deux&nbsp;: l’ancienne copie reste à sa place, et la nouvelle est rangée à côté, avec «&nbsp;(2)&nbsp;» dans son nom.</p>
+<p>La corbeille et les versions sont rangées sur le stockage lui-même&nbsp;: elles occupent de la place tant qu’elles sont conservées. Pour libérer cette place tout de suite, videz la corbeille.</p>
+
+<h2 id="place">Retrouver de la place</h2>
+<p>Dans une sauvegarde, le bouton «&nbsp;Modifier&nbsp;» permet d’activer la libération d’espace&nbsp;: une fois les fichiers copiés et vérifiés sur toutes les destinations, SafeLoc vous propose de les effacer de la source selon vos critères, par exemple ceux de plus d’un an ou de plus de 100 Mo. «&nbsp;Auto&nbsp;» et «&nbsp;Manu&nbsp;» marchent de la même façon, sur tous les appareils.</p>
+<p>Une simulation montre d’abord ce qui serait supprimé, sans rien supprimer. Un fichier n’est jamais retiré de la source s’il n’est pas présent et vérifié sur toutes les destinations.</p>
+
+<h2 id="deux-copies">Deux copies qui se surveillent</h2>
+<p>Une sauvegarde utilise un stockage au minimum, deux au maximum. Avec deux, chaque fois que vous regardez une photo ou ouvrez un fichier, SafeLoc le lit sur un disque et contrôle l’autre. Si un exemplaire est abîmé ou manquant, vous voyez quand même votre fichier, lu sur l’autre disque, et l’exemplaire fautif est recopié puis vérifié.</p>
+<p>Si un fichier recopié reste mauvais, c’est le disque qui fatigue&nbsp;: SafeLoc vous propose de réessayer, de vérifier tout le disque ou de le remplacer. Dans «&nbsp;Stockages&nbsp;», «&nbsp;Modifier&nbsp;» puis «&nbsp;Vérification complète&nbsp;» relit chaque fichier et affiche un rapport — combien sont abîmés, lesquels — pour décider en connaissance de cause.</p>
+
+<h2 id="panne">Si un disque tombe en panne</h2>
+<p>Avec deux stockages, vos fichiers sont toujours sur l’autre. Branchez un disque neuf. Dans «&nbsp;Stockages&nbsp;», touchez «&nbsp;Modifier&nbsp;» sur l’ancien, puis «&nbsp;Remplacer ce disque&nbsp;». SafeLoc recopie tout à partir de la copie restante et vérifie chaque fichier.</p>
+<p>Avec un seul stockage, laissez aussi l’ancien disque branché&nbsp;: les fichiers que vous avez effacés de la source n’existent que là. SafeLoc les recopie d’abord sur le nouveau, et ne quitte l’ancien que si rien ne manque. Si l’ancien ne peut plus être lu en entier, SafeLoc vous le dit et vous demande quoi faire.</p>
+<p>Quand vous ajoutez un second stockage à une sauvegarde, il reçoit aussi les fichiers déjà effacés de la source&nbsp;: ils sont recopiés depuis le premier.</p>
+
+<h2 id="contact">Nous écrire</h2>
+<p>Dans l’application, en bas de l’accueil, «&nbsp;Proposer une idée&nbsp;» nous transmet vos idées et vos soucis. Vous pouvez aussi écrire à <a href="mailto:contact.safeloc.ch@gmail.com">contact.safeloc.ch@gmail.com</a>.</p>
+
+      </div>
+  </div>
+</div>
+    </main>
+
+    <footer class="foot">
+      <div class="wrap foot-grid">
+        <div class="foot-brand">
+          <a class="brand" href="./" aria-label="SafeLoc, page d’accueil">
+            <img src="assets/mark-96.png" width="40" height="40" alt="" loading="lazy" />
+            <span class="brand-name">Safe<b>Loc</b></span>
+          </a>
+          <p>Vos fichiers, chez vous. Sauvegardes locales, en double exemplaire, sans cloud.</p>
+        </div>
+        <nav class="foot-nav" aria-label="L’application">
+          <h2>L’application</h2>
+          <ul>
+            <li><a href="./#telecharger">Télécharger</a></li>
+            <li><a href="app/">Ouvrir l’application web</a></li>
+            <li><a href="demos.html">Démos</a></li>
+            <li><a href="aide.html">Aide</a></li>
+          </ul>
+        </nav>
+        <nav class="foot-nav" aria-label="Informations">
+          <h2>Informations</h2>
+          <ul>
+            <li><a href="confidentialite.html">Politique de confidentialité</a></li>
+            <li><a href="supprimer-compte.html">Supprimer son compte</a></li>
+            <li><a href="aide.html#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="foot-lang">
+          <h2>Langue</h2>
+          <ul>
+            <li><a href="en/help.html" lang="en" hreflang="en">English</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="wrap foot-fine">
+        <p>Ce site ne dépose aucun cookie, ne mesure pas votre visite et ne charge rien depuis un autre site.</p>
+        <p>SafeLoc 1.0.18 — Laurent Leuba</p>
+      </div>
+    </footer>
+    <script src="assets/site.js" defer></script>
+
+  </body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "name": "SafeLoc",
+  "short_name": "SafeLoc",
+  "description": "Vos fichiers, chez vous : sauvegardez, regardez et organisez vos photos, vidéos et documents sur vos propres disques, sans cloud.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#03182d",
+  "theme_color": "#03182d",
+  "lang": "fr",
+  "categories": ["productivity", "utilities", "photo"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Sauvegardes", "url": "./#/backups", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Visionner", "url": "./#/media", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

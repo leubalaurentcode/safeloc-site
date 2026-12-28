@@ -1,0 +1,851 @@
+/*
+ * Démos : une seule feuille pour l'application et le site. Aucune couleur ici : chacun donne les siennes par
+ * les variables --dm-*. Mouvements en transform et opacity seulement. Préfixe dm- partout, pour ne rien confondre.
+ */
+.dm-stage {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: center;
+  gap: 14px;
+  padding: 16px;
+  border-radius: 14px;
+  background: var(--dm-back);
+  color: var(--dm-text);
+  font-size: 0.95rem;
+  line-height: 1.35;
+}
+.dm-stage [data-tap] {
+  cursor: pointer;
+}
+.dm-ico {
+  flex: none;
+  width: 1.15em;
+  height: 1.15em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.dm-kind {
+  width: 1.6em;
+  height: 1.6em;
+  color: var(--dm-brand);
+}
+.dm-name {
+  min-width: 0;
+  font-weight: 700;
+  overflow-wrap: break-word;
+}
+.dm-note,
+.dm-muted {
+  color: var(--dm-muted);
+  font-size: 0.87em;
+}
+
+/* Les boîtes et les traits */
+.dm-map {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(3rem, 12%, 5rem) minmax(0, 1fr);
+}
+.dm-map.is-alone {
+  grid-template-columns: minmax(0, 1fr);
+}
+.dm-side {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: center;
+  gap: 12px;
+  min-width: 0;
+}
+.dm-side.n2 {
+  grid-auto-rows: 1fr;
+  align-content: stretch;
+}
+.dm-lane {
+  position: relative;
+}
+.dm-links {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+.dm-links.is-tall {
+  display: none;
+}
+.dm-link {
+  fill: none;
+  stroke: var(--dm-muted);
+  opacity: 0.5;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+}
+.dm-link.is-cut {
+  stroke-dasharray: 3 8;
+}
+.dm-link.is-on {
+  opacity: 1;
+  stroke: var(--dm-brand);
+}
+.dm-box {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  gap: 6px;
+  min-width: 0;
+  padding: 10px 12px;
+  border: 1.5px solid var(--dm-line);
+  border-radius: 12px;
+  background: var(--dm-box);
+}
+.dm-box.is-down {
+  border-style: dashed;
+  border-color: var(--dm-alert);
+}
+.dm-box.is-down .dm-kind {
+  color: var(--dm-muted);
+}
+.dm-box.is-busy {
+  border-color: var(--dm-brand);
+}
+.dm-box.is-good {
+  border-color: var(--dm-ok);
+}
+.dm-box-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.dm-box-sub {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 10px;
+}
+.dm-pill,
+.dm-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-self: start;
+  gap: 5px;
+  padding: 2px 9px;
+  border-radius: 99px;
+  background: var(--dm-brand-soft);
+  color: var(--dm-brand-text);
+  font-size: 0.82em;
+  font-weight: 700;
+}
+.is-down .dm-pill,
+.dm-badge.is-alert {
+  background: var(--dm-alert-soft);
+  color: var(--dm-alert);
+}
+.is-good .dm-pill,
+.dm-badge.is-ok {
+  background: var(--dm-ok-soft);
+  color: var(--dm-ok);
+}
+.dm-badge.is-twice {
+  background: var(--dm-twice);
+  color: var(--dm-on-twice);
+}
+.dm-badge.is-warn {
+  background: var(--dm-warn-soft);
+  color: var(--dm-warn);
+}
+.dm-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+/* Les fichiers */
+.dm-files {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 5px;
+}
+.dm-file {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+.dm-thumb {
+  position: relative;
+  display: block;
+  flex: none;
+  width: 1.85em;
+  height: 1.85em;
+}
+.dm-art {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 6px;
+}
+.dm-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: grid;
+  place-items: center;
+  width: 1.1em;
+  height: 1.1em;
+  margin: -0.55em 0 0 -0.55em;
+  border-radius: 50%;
+  background: var(--dm-veil);
+  color: var(--dm-on-veil);
+}
+.dm-play .dm-ico {
+  width: 0.7em;
+  height: 0.7em;
+  fill: currentColor;
+}
+.dm-sign {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  display: grid;
+  place-items: center;
+  width: 1.2em;
+  height: 1.2em;
+  border-radius: 50%;
+  background: var(--dm-brand);
+  color: var(--dm-box);
+}
+.dm-sign .dm-ico {
+  width: 0.8em;
+  height: 0.8em;
+  stroke-width: 3.5;
+}
+.dm-file-name {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.dm-word {
+  flex: none;
+  color: var(--dm-brand-text);
+  font-size: 0.87em;
+  font-weight: 700;
+}
+.is-bad > .dm-word,
+.is-hole > .dm-word {
+  color: var(--dm-alert);
+}
+.is-bad > .dm-thumb > .dm-sign {
+  background: var(--dm-alert);
+}
+.is-bad > .dm-thumb > .dm-art {
+  opacity: 0.55;
+}
+.is-hole > .dm-thumb {
+  border: 1.5px dashed var(--dm-muted);
+  border-radius: 6px;
+}
+.is-hole > .dm-thumb > * {
+  opacity: 0.18;
+}
+.is-hole > .dm-file-name {
+  color: var(--dm-muted);
+}
+.dm-file.is-copy > .dm-thumb > .dm-art,
+.dm-file.is-move > .dm-thumb > .dm-art {
+  animation: dm-come 0.35s ease-out;
+}
+.dm-sign {
+  animation: dm-come 0.2s ease-out;
+}
+@keyframes dm-come {
+  from {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+}
+
+/* Le fichier en route : de gauche à droite, ou de haut en bas sur un écran étroit. */
+.dm-fly {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 1;
+  margin: -0.95em 0 0 -0.95em;
+  opacity: 0;
+  animation: dm-right 0.45s ease-in-out;
+}
+.dm-fly.is-at0 {
+  top: 25%;
+}
+.dm-fly.is-at1 {
+  top: 75%;
+}
+.dm-fly.is-along {
+  animation-name: dm-down;
+}
+.dm-fly.is-back {
+  animation-direction: reverse;
+}
+@keyframes dm-right {
+  0% {
+    opacity: 0;
+    transform: translateX(-3em);
+  }
+  25%,
+  75% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(3em);
+  }
+}
+@keyframes dm-down {
+  0% {
+    opacity: 0;
+    transform: translateY(-3em);
+  }
+  25%,
+  75% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(3em);
+  }
+}
+
+/* La fiche d'une sauvegarde */
+.dm-card {
+  display: grid;
+  gap: 4px;
+}
+.dm-route {
+  overflow-wrap: break-word;
+}
+.dm-route + .dm-badges {
+  margin-top: 4px;
+}
+
+/* La petite fenêtre */
+.dm-panel {
+  width: 100%;
+  max-width: 28rem;
+  justify-self: center;
+  border: 1.5px solid var(--dm-line);
+  border-radius: 14px;
+  background: var(--dm-box);
+}
+.dm-panel-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  padding: 11px 14px 9px;
+  border-bottom: 1.5px solid var(--dm-line);
+}
+.dm-panel-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
+  padding: 12px 14px 14px;
+}
+.dm-panel.is-system {
+  border-width: 3px;
+  border-color: var(--dm-muted);
+  border-radius: 22px;
+}
+.dm-panel.is-system > .dm-panel-top {
+  justify-content: center;
+  border-bottom: 0;
+  text-align: center;
+}
+.dm-heading {
+  font-weight: 700;
+}
+.dm-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  min-height: 44px;
+  padding: 7px 11px;
+  border: 1.5px solid var(--dm-line);
+  border-radius: 9px;
+}
+.dm-row.is-line,
+.dm-row.is-entry {
+  border-color: transparent;
+  border-bottom-color: var(--dm-line);
+  border-radius: 0;
+  padding-left: 2px;
+  padding-right: 2px;
+}
+.dm-row.is-on {
+  border-color: var(--dm-brand);
+  border-radius: 9px;
+  background: var(--dm-brand-soft);
+}
+.dm-row.is-entry.is-on,
+.dm-row.is-line.is-hot,
+.dm-row.is-entry.is-hot {
+  padding-left: 9px;
+  padding-right: 9px;
+}
+.dm-row-text {
+  display: grid;
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+.dm-row-label {
+  min-width: 0;
+  font-weight: 600;
+}
+.dm-value {
+  max-width: 55%;
+  text-align: right;
+}
+.dm-more {
+  color: var(--dm-muted);
+}
+.dm-tick {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 1.4em;
+  height: 1.4em;
+  border: 1.5px solid var(--dm-muted);
+  border-radius: 5px;
+  background: var(--dm-box);
+}
+.is-choice > .dm-tick {
+  border-radius: 50%;
+}
+/* Un interrupteur : la bille à droite quand il est allumé, à gauche sinon. */
+.is-switch > .dm-tick {
+  position: relative;
+  width: 2.5em;
+  border-radius: 99px;
+}
+.is-switch > .dm-tick::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 3px;
+  width: 0.95em;
+  height: 0.95em;
+  margin-top: -0.475em;
+  border-radius: 50%;
+  background: var(--dm-muted);
+}
+.is-switch.is-on > .dm-tick::before {
+  left: auto;
+  right: 3px;
+  background: var(--dm-box);
+}
+.is-switch > .dm-tick > .dm-ico {
+  display: none;
+}
+.is-on > .dm-tick {
+  border-color: var(--dm-brand);
+  background: var(--dm-brand);
+  color: var(--dm-box);
+}
+.dm-field {
+  display: grid;
+  gap: 3px;
+}
+.dm-input {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 7px 11px;
+  border: 1.5px solid var(--dm-muted);
+  border-radius: 9px;
+}
+.dm-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+.dm-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 38px;
+  padding: 6px 12px;
+  border: 1.5px solid var(--dm-line);
+  border-radius: 9px;
+  background: var(--dm-box);
+  font-weight: 600;
+}
+.dm-button.is-main {
+  border-color: var(--dm-brand);
+  background: var(--dm-brand);
+  color: var(--dm-on-brand);
+}
+.dm-button.is-on {
+  border-color: var(--dm-brand);
+  background: var(--dm-brand-soft);
+  color: var(--dm-brand-text);
+}
+.dm-button.is-danger {
+  border-color: var(--dm-danger);
+  color: var(--dm-danger);
+}
+.dm-tip {
+  padding: 8px 11px;
+  border-radius: 9px;
+  background: var(--dm-brand-soft);
+}
+.dm-tip.is-ok {
+  background: var(--dm-ok-soft);
+}
+.dm-tip.is-warn {
+  background: var(--dm-warn-soft);
+}
+.dm-tip.is-alert {
+  background: var(--dm-alert-soft);
+}
+.dm-thumbs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  font-size: 1.8em;
+}
+.dm-thumbs .dm-play .dm-ico {
+  stroke-width: 1;
+}
+.dm-progress {
+  display: grid;
+  gap: 6px;
+}
+.dm-bar {
+  width: 100%;
+  height: 10px;
+}
+.dm-bar path {
+  fill: none;
+  stroke: var(--dm-line);
+  stroke-width: 8;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+}
+.dm-bar .dm-bar-done {
+  stroke: var(--dm-brand);
+}
+.dm-report {
+  display: grid;
+  gap: 6px;
+}
+.dm-fact {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+/* « Visionner » */
+.dm-month {
+  display: grid;
+  gap: 6px;
+}
+.dm-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 7px;
+}
+/* Carrée par le remplissage : aspect-ratio manque aux WebView anciennes. */
+.dm-cell {
+  position: relative;
+  display: block;
+  padding-top: 100%;
+  border-radius: 8px;
+}
+.dm-cell > .dm-thumb {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+.dm-cell .dm-play {
+  width: 1.7em;
+  height: 1.7em;
+  margin: -0.85em 0 0 -0.85em;
+}
+.dm-cell .dm-play .dm-ico {
+  width: 1em;
+  height: 1em;
+}
+.dm-cell.is-away > .dm-thumb {
+  opacity: 0.25;
+}
+.dm-kept {
+  position: absolute;
+  right: 3px;
+  bottom: 3px;
+  display: grid;
+  place-items: center;
+  width: 1.6em;
+  height: 1.6em;
+  border-radius: 50%;
+  background: var(--dm-ok-soft);
+  color: var(--dm-ok);
+}
+.dm-kept .dm-ico {
+  width: 1.05em;
+  height: 1.05em;
+}
+.dm-photo {
+  position: relative;
+  border-radius: 10px;
+  /* L'image entière, sur fond sombre, comme dans la visionneuse. */
+  background: var(--dm-veil);
+}
+.dm-photo > .dm-thumb {
+  width: 100%;
+  height: 11rem;
+}
+.dm-photo > .dm-thumb .dm-play {
+  width: 3em;
+  height: 3em;
+  margin: -1.5em 0 0 -1.5em;
+}
+.dm-photo > .dm-thumb .dm-play .dm-ico {
+  width: 1.8em;
+  height: 1.8em;
+}
+.dm-photo-name {
+  position: absolute;
+  left: 8px;
+  bottom: 8px;
+  max-width: 75%;
+  padding: 2px 9px;
+  border-radius: 7px;
+  background: var(--dm-veil);
+  color: var(--dm-on-veil);
+  font-weight: 600;
+}
+.dm-key {
+  position: absolute;
+  right: 6px;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--dm-veil);
+  color: var(--dm-on-veil);
+}
+.dm-key.is-close {
+  top: 6px;
+}
+.dm-key.is-next {
+  top: 50%;
+  margin-top: -22px;
+}
+
+/* Ce que l'on peut toucher : entouré, avec le mot « Ici ». */
+.dm-stage .is-hot {
+  outline: 3px solid var(--dm-brand);
+  outline-offset: 2px;
+  border-radius: 9px;
+}
+.dm-stage .dm-key.is-hot {
+  border-radius: 50%;
+}
+.dm-button.is-hot,
+.dm-input.is-hot {
+  min-height: 44px;
+}
+.dm-here {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 3px;
+  margin-left: auto;
+  padding: 2px 8px;
+  border-radius: 99px;
+  background: var(--dm-brand);
+  color: var(--dm-on-brand);
+  font-size: 0.82em;
+  font-weight: 700;
+}
+.dm-button.is-main .dm-here {
+  background: var(--dm-on-brand);
+  color: var(--dm-brand);
+}
+/* Posé sur le bord : il ne prend la place de rien. */
+.dm-box > .dm-here {
+  position: absolute;
+  top: -0.9em;
+  right: 10px;
+}
+.dm-cell > .dm-here {
+  position: absolute;
+  top: -0.6em;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.dm-key > .dm-here {
+  position: absolute;
+  top: 9px;
+  right: 50px;
+}
+
+/* En em : un texte agrandi fait aussi passer à la disposition étroite. */
+@media (max-width: 35em) {
+  .dm-stage {
+    padding: 10px;
+    gap: 10px;
+  }
+  .dm-map {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .dm-side.n2 {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-auto-rows: auto;
+    gap: 10px;
+  }
+  .dm-lane {
+    height: 2.6rem;
+  }
+  .dm-links.is-wide {
+    display: none;
+  }
+  .dm-links.is-tall {
+    display: block;
+  }
+  .dm-fly {
+    animation-name: dm-down;
+  }
+  .dm-fly.is-along {
+    animation-name: dm-right;
+  }
+  .dm-fly.is-at0 {
+    top: 50%;
+    left: 25%;
+  }
+  .dm-fly.is-at1 {
+    top: 50%;
+    left: 75%;
+  }
+  .dm-side.n2 .dm-box {
+    padding: 9px;
+  }
+  .dm-side.n2 .dm-box-top {
+    gap: 6px;
+  }
+  .dm-side.n2 .dm-file {
+    /* Texte agrandi : le mot de l'état passe sous l'image au lieu de sortir de la boîte. */
+    flex-wrap: wrap;
+    gap: 2px 6px;
+  }
+  /* Deux boîtes côte à côte : le mot de l'état prend la place du nom, l'image dit encore quel fichier c'est. */
+  .dm-side.n2 .dm-file:not(.is-ok) > .dm-file-name {
+    display: none;
+  }
+}
+/* Téléphone couché : l'image est à côté du texte, dans une demi-largeur. */
+@media (min-width: 35.01em) and (max-height: 30em) {
+  .dm-stage {
+    padding: 8px;
+    gap: 7px;
+    font-size: 0.85rem;
+  }
+  .dm-map {
+    grid-template-columns: minmax(0, 1fr) 2rem minmax(0, 1fr);
+  }
+  .dm-box {
+    gap: 4px;
+    padding: 6px 8px;
+  }
+  .dm-side {
+    gap: 7px;
+  }
+  .dm-files {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 6px;
+  }
+  /* Comme sur un petit téléphone : les noms se lisent du côté « From ». */
+  .dm-side.is-to .dm-file-name,
+  .dm-card .dm-route,
+  .dm-box-sub > .dm-note {
+    display: none;
+  }
+  .dm-side.is-from .dm-file {
+    flex: 1 0 100%;
+  }
+  .dm-photo > .dm-thumb {
+    height: 9rem;
+  }
+  .dm-panel-top {
+    padding: 6px 10px;
+  }
+  .dm-panel-body {
+    gap: 7px;
+    padding: 7px 10px 9px;
+  }
+}
+/* Petit téléphone : l'essentiel d'abord, pour que l'image tienne sous le texte. */
+@media (max-width: 35em) and (max-height: 42em) {
+  .dm-stage {
+    padding: 8px;
+    gap: 6px;
+    font-size: 0.875rem;
+  }
+  .dm-lane {
+    height: 1.3rem;
+  }
+  .dm-box,
+  .dm-side.n2 .dm-box {
+    gap: 4px;
+    padding: 6px 8px;
+  }
+  .dm-files {
+    gap: 3px;
+  }
+  .dm-side .dm-files {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+  }
+  /* Les noms se lisent du côté « From » ; dans deux boîtes côte à côte, l'image suffit, et le mot dès que l'état change. */
+  .dm-side.n2 .dm-files {
+    gap: 4px 6px;
+  }
+  .dm-side.n2.is-to .dm-file-name,
+  .dm-card .dm-route,
+  .dm-box-sub > .dm-note {
+    display: none;
+  }
+  .dm-photo > .dm-thumb {
+    height: 9rem;
+  }
+  .dm-panel-top {
+    padding: 7px 10px;
+  }
+  .dm-panel-body {
+    gap: 8px;
+    padding: 8px 10px 10px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  /* Sans transition du tout : même très courte, elle laisse voir un instant la couleur du pas d'avant. */
+  .dm-stage *,
+  .demo-next {
+    animation: none !important;
+    transition: none !important;
+  }
+}
