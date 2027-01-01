@@ -1,7 +1,7 @@
 /* Service worker de LocaFiles : rend l'application utilisable hors connexion. */
-const VERSION = '56755bc7c546';
+const VERSION = 'ffe69cb2a6ea';
 const CACHE = `safeloc-${VERSION}`;
-const PRECACHE = ["./","assets/delete-8_aIFEZN.js","assets/delete-CWw-cvIQ.js","assets/index-CIGLp3Dy.css","assets/index-cvLYJhd5.js","assets/index.esm-BpJwXU3W.js","assets/index.esm-CgwTGUp6.js","assets/index.esm-DGb473wC.js","assets/index.esm-DYNKXAEc.js","assets/privacy-C8lovrNI.js","assets/privacy-jhc9ueRc.js","secours.js","manifest.webmanifest","icons/icon-192.png","icons/icon-512.png","icons/favicon-32.png","icons/mark-96.png"];
+const PRECACHE = ["./","assets/delete-DlRAuvUp.js","assets/delete-DqHcbEKy.js","assets/index-C_3jq6WP.js","assets/index-DqX_-LQK.css","assets/index.esm-BpJwXU3W.js","assets/index.esm-CgwTGUp6.js","assets/index.esm-DGb473wC.js","assets/index.esm-DYNKXAEc.js","assets/lost-BJc_AYP9.js","assets/lost-WRGzIRTk.js","assets/privacy-BIy58F-L.js","assets/privacy-DIGM8PIC.js","secours.js","manifest.webmanifest","icons/icon-192.png","icons/icon-512.png","icons/favicon-32.png","icons/mark-96.png"];
 
 /**
  * La configuration du déploiement (projet Firebase…). Sans elle, l'application ne sait pas à quel compte

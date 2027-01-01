@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Help — LocaFiles</title>
-    <meta name="description" content="Make your first backup with LocaFiles, change it, reinstall the app, connect a NAS, leave Google Photos, share a storage." />
+    <meta name="description" content="Make your first backup with LocaFiles, change it, reinstall the app, connect a NAS, leave Google Photos, back up as a family." />
     <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta name="theme-color" content="#03182d" />
@@ -22,7 +22,7 @@
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="LocaFiles" />
     <meta property="og:title" content="Help — LocaFiles" />
-    <meta property="og:description" content="Make your first backup with LocaFiles, change it, reinstall the app, connect a NAS, leave Google Photos, share a storage." />
+    <meta property="og:description" content="Make your first backup with LocaFiles, change it, reinstall the app, connect a NAS, leave Google Photos, back up as a family." />
     <meta property="og:url" content="https://www.locafiles.ch/en/help.html" />
     <meta property="og:locale" content="en_GB" />
     <meta property="og:image" content="https://www.locafiles.ch/assets/partage-en.png" />
@@ -90,22 +90,27 @@
         <h2>On this page</h2>
         <ol>
           <li><a href="#first-backup">Your first backup</a></li>
+          <li><a href="#up-to-date">Keeping your copies up to date</a></li>
+          <li><a href="#levels">Safety levels</a></li>
+          <li><a href="#is-this-expected">“Is this expected?”: many files have changed all at once</a></li>
           <li><a href="#install">Installing on Mac, Windows or Linux</a></li>
           <li><a href="#new-version">Installing a new version</a></li>
           <li><a href="#edit">Changing a backup</a></li>
           <li><a href="#duplicates">Avoiding duplicates</a></li>
           <li><a href="#reinstall">Reinstalling LocaFiles</a></li>
+          <li><a href="#account">With or without an account?</a></li>
           <li><a href="#new-device">Phone or computer replaced, lost or broken</a></li>
           <li><a href="#google-account">Signing in with a Google account</a></li>
           <li><a href="#nas">Connecting a NAS or a network drive</a></li>
           <li><a href="#drive">A Google Drive folder, seen from the computer</a></li>
           <li><a href="#google">Getting your photos back from Google</a></li>
-          <li><a href="#sharing">Sharing a storage with your family</a></li>
+          <li><a href="#same-drive">Several people on the same drive</a></li>
           <li><a href="#media">Looking at your photos and videos</a></li>
           <li><a href="#offline">View your files away from home, with no connection</a></li>
-          <li><a href="#files">Finding and tidying your files</a></li>
-          <li><a href="#trash">Getting back a deleted or replaced file</a></li>
+          <li><a href="#files">Finding your files</a></li>
+          <li><a href="#trash">Getting back a replaced file</a></li>
           <li><a href="#two-copies">Two copies that watch each other</a></li>
+          <li><a href="#format">A disk that all your devices can read</a></li>
           <li><a href="#failure">If a drive fails</a></li>
           <li><a href="#contact">Writing to us</a></li>
         </ol>
@@ -115,8 +120,8 @@
 <ol class="guide-steps">
   <li>
     <div>
-      <h3>Install LocaFiles and create your account</h3>
-      <p><a href="./#download">Download the version made for your device</a>, open it, then create an account with your e-mail address.</p>
+      <h3>Install LocaFiles</h3>
+      <p><a href="./#download">Download the version made for your device</a>, then open it. No account needed. If you want to see the same backups on several devices, tap “Sign in” on the home screen.</p>
     </div>
   </li>
   <li>
@@ -145,8 +150,33 @@
   </li>
 </ol>
 <div class="callout">
-  <p><strong>A tip:</strong> choose two storages rather than one. Two drives almost never fail on the same day. Use two different drives: two folders on the same drive would be lost together.</p>
+  <p><strong>A tip:</strong> choose two storages rather than one. Two drives almost never fail on the same day. Use two different drives: two folders on the same drive, or in the same Google Drive, would be lost together.</p>
 </div>
+
+<h2 id="up-to-date">Keeping your copies up to date</h2>
+<p><strong>On a phone or tablet, backups only run while LocaFiles is open.</strong> LocaFiles does not send reminders: a photo taken since the last backup is not copied yet. Make it a habit to plug in your disk and open LocaFiles once a month, and after every trip or celebration. You can put a reminder in your calendar.</p>
+<p>After 30 days without a backup, the home screen turns orange. On a computer, the installed app carries on in the background, as long as the computer is on and the disk is plugged in.</p>
+
+<p><strong>Unplug the drive once the copy is finished</strong>, and put it away. A virus, a power surge or a theft that hits the computer will not hit an unplugged drive.</p>
+
+<h2 id="levels">Safety levels</h2>
+<p>LocaFiles gives your copies a level from 0 to 3, with a colour. The home screen shows that of your least safe backup: tap it to read the explanations.</p>
+<ul>
+  <li><strong>Level 3, green: two drives.</strong> Two copies, on two other drives. If one fails, the other keeps everything.</li>
+  <li><strong>Level 2, yellow: two copies.</strong> There are two copies, but only one other drive: either one of the copies is on your device, or both are on the same drive. If that drive is lost, only your device is left.</li>
+  <li><strong>Level 1, orange: one copy.</strong> One copy is somewhere other than your device. That already helps, but there is only one.</li>
+  <li><strong>Level 0, red: same place.</strong> The copy is on the same device or drive as your files, or in the same Google Drive. If it is lost, everything is gone.</li>
+</ul>
+<p>A NAS, or an online space such as Google Drive, counts as a single drive. If your files and their copy are in the same Google Drive account, losing that account means losing both: LocaFiles then shows level 0.</p>
+<p>LocaFiles relies on what your devices tell it. When it cannot know where a folder is, for example in a browser, it counts it as another drive. Check for yourself that your two storages really are two different drives.</p>
+
+<h2 id="is-this-expected">“Is this expected?”: many files have changed all at once</h2>
+<p>If more than 50 files already copied, and more than one in five, have changed since the last backup, LocaFiles asks you before replacing their copies. New files are copied as usual.</p>
+<ul>
+  <li><strong>You have edited or converted many files.</strong> Tap “Yes, continue”.</li>
+  <li><strong>You do not know why.</strong> Tap “No, keep my copies”, then open a few files on your device. If they cannot be read, a virus may have damaged them: unplug the drive, your copies are still good.</li>
+</ul>
+<p>During an automatic backup, LocaFiles replaces nothing and tells you on the home screen.</p>
 
 <h2 id="install">Installing on Mac, Windows or Linux</h2>
 <p>The computer version does not carry Apple’s or Microsoft’s signature yet. So the system warns you the first time you open each version:</p>
@@ -166,8 +196,8 @@
 <p>Your backups, storages and settings are kept.</p>
 
 <h2 id="edit">Changing a backup</h2>
-<p>In “Backups”, each backup is summed up with a few labels (on, files secured, last copy, auto or manual): tap it to open it, then “Edit”. Its name, what it copies, where and when: everything is changed there.</p>
-<p>The label of the secured files is <strong>light green</strong> when they are on one storage, <strong>dark green</strong> when they are on two, and orange if some are missing. “Single” or “double” is also written out.</p>
+<p>In “Backups”, each backup is summed up with a few labels (on, files copied, safety level, last copy, auto or manual): tap it to open it, then “Edit”. Its name, what it copies, where and when: everything is changed there.</p>
+<p>The label of the copied files turns orange if some are missing. Next to it, another label gives the <a href="#levels">safety level</a>.</p>
 <p>To add, change or remove a storage, tap “Edit” and tick one or two storages. LocaFiles then offers to copy your files to the new one. Removing a storage does not erase the copies on it.</p>
 <p>To back up another folder, tap “Edit”: tick what the backup should contain, untick the rest. The copies already made stay in your storages. If you change your mind, tick the source again.</p>
 <p>A folder or an album already backed up elsewhere is pointed out, and is not ticked in advance.</p>
@@ -177,18 +207,25 @@
 <p>It also warns you when a folder is already backed up on another storage. That is useful if you want one more copy; if not, cancel.</p>
 
 <h2 id="reinstall">Reinstalling LocaFiles</h2>
-<p>Sign in with the same account: your storages and backups come back. The system forgot your permissions when the app was uninstalled; LocaFiles shows you the folders to confirm, one by one.</p>
+<p><strong>Without an account:</strong> add your external drive or NAS again before creating a backup. LocaFiles finds the list of your backups there and offers to restore it. If your copies were on the device itself, you have to create the backups again.</p>
+<p><strong>With an account:</strong> sign in with the same account: your storages and backups come back. The system forgot your permissions when the app was uninstalled; LocaFiles shows you the folders to confirm, one by one.</p>
 <p>If you chose to keep your settings “On this device only”, they go away with the app: you then have to create the backups again. Your backed-up files do not move.</p>
 <p>With several devices on the same account: a backup deleted or a storage removed on one is removed on the others too, the next time they open. A storage stays as long as a backup uses it. Your files are not affected.</p>
 
+<h2 id="account">With or without an account?</h2>
+<p><strong>Without an account</strong> is how LocaFiles opens. You see the backups and storages of this device only. Nothing is online.</p>
+<p><strong>With an account,</strong> you see the same list on all your devices. Tap “Sign in” on the home screen. What you have already set up is added to your account.</p>
+<p>When you sign out, you choose: your backups carry on on this device without an account, or LocaFiles becomes empty there.</p>
+
 <h2 id="new-device">Phone or computer replaced, lost or broken</h2>
+<p>Phone lost or stolen, or password forgotten? Follow the page <a href="lost-phone.html">“I lost or changed my phone”</a>.</p>
 <p>Your backed-up files are still on your storages. To put them on the new device:</p>
 <ol>
-  <li>Install LocaFiles and sign in with the same account.</li>
-  <li>Plug in your drive, or join the Wi-Fi of your NAS. In “Storages”, open the storage and tap “Link” if LocaFiles asks for it.</li>
-  <li>Tap “Open”, then “Get everything back…”, and choose a new folder on the device.</li>
+  <li>Install LocaFiles. If you had an account, sign in with the same one.</li>
+  <li>Plug in your drive, or join the Wi-Fi of your NAS. In “Storages”, open the storage and tap “Link” if LocaFiles asks for it. Without an account, tap “Add a storage” and choose the same folder as before.</li>
+  <li>Tap “Open”. At the bottom, open “Options”, tap “Get my files back…” and choose a new folder on the device.</li>
 </ol>
-<p>The storage keeps all its files. To take back only a few, tick them, then tap “Download”. On iPhone and iPad, photos arrive in the Files app, not in the Photos app. In a browser that cannot choose a folder, install the app.</p>
+<p>Do you have several drives? The same button is in “View”, “Options”: LocaFiles asks which ones to get back. All are ticked to start with, and a file that is on two drives is copied only once. The storage keeps all its files. To take back a single file, open it, then save it to your device. On iPhone and iPad, photos arrive in the Files app, not in the Photos app. In a browser that cannot choose a folder, install the app.</p>
 
 <h2 id="google-account">Signing in with a Google account</h2>
 <p>On Android and in the browser, tap “Continue with Google”.</p>
@@ -230,36 +267,50 @@
   <li>You can import another export later, even into the same folder: a photo that is already there is not copied again, and two different photos with the same name are both kept (the second one gets “(2)” in its name).</li>
 </ol>
 
-<h2 id="sharing">Sharing a storage with your family</h2>
-<p>In “Storages”, open the storage, then “Share”. Enter the person’s e-mail address and choose what they can do: view only, or view and edit.</p>
-<p>That person must be able to reach the disk from their own device: a family NAS, for example, or a drive you lend each other. They sign in to LocaFiles with that address, then add the same folder as a storage.</p>
-<p>Several people can back up to the same drive. If a folder with the same name already contains someone else’s files, LocaFiles offers you a new folder: nothing is replaced without your agreement.</p>
+<h2 id="same-drive">Several people on the same drive</h2>
+<p>Each person opens LocaFiles on their own device, then adds the same folder as a storage: a family NAS, for example.</p>
+<p><strong>Everyone then sees all the files in that folder</strong> and can back up their own. LocaFiles offers no way to delete, rename or move a file: nobody erases other people’s photos by mistake. To keep files to yourself, choose another NAS folder that only you can open: the settings of the NAS are where each person gets their own name, password and folders.</p>
+<p>Several people can back up to the same drive. If a folder with the same name already contains someone else’s files, LocaFiles offers you a new folder: other people’s files are not replaced.</p>
+<p>Please note: this protection applies inside LocaFiles. With a computer, anyone allowed to write to that folder can still delete a file there. On a NAS, turn on the recycle bin of the shared folder.</p>
 
 <h2 id="media">Looking at your photos and videos</h2>
-<p>The <strong>“View”</strong> tab gathers the photos and videos of your storages in a single gallery, from the most recent to the oldest. On the side, tap a year, then a month, to jump straight to it. When a backed-up file is still on your device, LocaFiles opens it from the device: it is faster. Otherwise, it reads it from your storage.</p>
+<p>The <strong>“View”</strong> tab gathers the photos and videos of your storages in a single gallery, from the most recent to the oldest. To go to a date, tap the month shown at the top, to the right of the search box, for example “Dec 2026”: a panel opens. Tap the year, on the right: only its months are shown. Then tap the month. When a backed-up file is still on your device, LocaFiles opens it from the device: it is faster. Otherwise, it reads it from your storage.</p>
+<p><strong>Just to look.</strong> You can add a drive or a NAS without creating a backup: its photos and files appear in “View”, and nothing is copied to it. To add your files later, choose this storage in a backup: other people who use it will see them too.</p>
 <p>Tap a thumbnail to see the photo or video full screen. Swipe left or right (or use the arrows) to move to the next or the previous one; the button at the top saves it to your device.</p>
-<p>All your backup storages are shown to start with, and each new storage is added by itself. In “Options”, at the bottom, “Choose storages” lets you untick some. Your choice is kept with your settings: if you keep them in your account or on a storage, you get it back after reinstalling. When two storages hold the same copies (a backup in two copies), each photo shows up only once; deleting it here removes it from both. If one of the two is not plugged in, it keeps its copy: LocaFiles tells you before deleting or renaming.</p>
-<p>Photos taken with an iPhone are often in the HEIC format. When they are in a folder, LocaFiles copies them exactly as they are. When you add them from the photo library of an iPhone or iPad, with “Add files”, the device may provide a converted copy, slightly less faithful: keep the original in Photos. Only iPhones and iPads (from iOS 17) can display HEIC photos. On other devices they keep an icon: save them to open them with another app. Some iPhone videos (HEVC format) play only their sound on other devices: LocaFiles tells you, and the file is intact.</p>
+<p>All your backup storages are shown to start with, and each new storage is added by itself. In “Options”, at the bottom, “Choose storages” lets you untick some. Your choice is kept with your settings: if you keep them in your account or on a storage, you get it back after reinstalling. When two storages hold the same copies (a backup in two copies), each photo shows up only once.</p>
+<p>On iPhone and iPad, “My photos and videos” backs up the whole photo library. When the device asks, give full access. The first copy can take several hours, because photos kept in iCloud are downloaded first: stay on Wi-Fi, plug in the device and keep LocaFiles open. If it stops, start it again: it carries on where it left off. Hidden photos are not copied. An edited photo is kept twice: the original and the edited version.</p>
+<p>Photos taken with an iPhone are often in the HEIC format. In a backup of “My photos and videos” or of a folder, LocaFiles copies them exactly as they are. Only iPhones and iPads (from iOS 17) can display HEIC photos. On other devices they keep an icon: save them to open them with another app. Some iPhone videos (HEVC format) play only their sound on other devices: LocaFiles tells you, and the file is intact.</p>
 
 <h2 id="offline">View your files away from home, with no connection</h2>
 <p>LocaFiles can keep a copy of your recent files inside the app. You can then see them anywhere, even when your drive or NAS cannot be reached. In the installed app, this is on from the first launch (on iPhone and iPad, from iOS 26); you can turn it off in “Settings”, “Offline mode”. In a browser, open “View”, then “Options”, tap “Offline”, then “Turn on”.</p>
 <p>LocaFiles manages the space by itself. To start with, it keeps all your files, the most recent first, 2 GB at most, and always leaves at least 15% of the device’s storage free. The oldest make room for the new ones. If the device does not have enough room for these settings, LocaFiles shows the space and percentage left, how much it can keep at most, and when possible offers to leave less space free. At the bottom of “View”, a link reminds you how to keep more. You can change these limits in “Settings”, “Offline mode”, or from “View”: open “Options”, then tap “Offline mode settings”.</p>
 <p>Only files already copied to the device can be seen away from home, so open LocaFiles at home from time to time. Files over 200 MB stay on your storages. These copies are for viewing: they do not replace your backups, and they are erased when you sign out.</p>
 
-<h2 id="files">Finding and tidying your files</h2>
-<p>By default, “View” shows photos and videos. At the bottom, open “Options” and tap the file types to show — Photos, Videos, Documents, Music, Other: one or several at once — or, at the top, type a few letters of the name in the search box.</p>
-<p>Tap a file to open it. The three dots on the right let you save it to your device, rename it, delete it (it goes to the trash) or show it in its folder. To create folders or move files, go to “Storages” and tap “Open”.</p>
-<p>A backup always copies whatever is in its source. If you delete, rename or move a copy while the original still exists, the next backup puts a copy back in the old place, under the old name. LocaFiles reminds you when you do it.</p>
+<h2 id="files">Finding your files</h2>
+<p>At the top of “View”, two buttons change the display whenever you like: <strong>“Pictures”</strong> shows your photos and videos as thumbnails, <strong>“List”</strong> shows all your files line by line, with their name, size and date. LocaFiles remembers your choice.</p>
+<p>At the bottom, open “Options” and tap the file types to show — Photos, Videos, Documents, Music, Other: one or several at once — or, at the top, type a few letters of the name in the search box.</p>
+<p>Tap a file to open it. The three dots on the right let you save it to your device or see its earlier versions. To see only the files on one drive, go to “Storages” and tap “Open”: “View” opens with the name of this drive at the top. Tap this name, with its cross, to see all your storages again.</p>
+<p>LocaFiles does not delete, rename or move your copies: they stay safe. To remove a file from a drive, open that drive with your computer or your phone’s Files app. If the original still exists, the next backup will put a copy back.</p>
+<p><strong>Is the drive full, or almost?</strong> The installed app warns you on the home screen when little room is left, if the drive lets it be read. Get a larger drive and plug in both: in “Storages”, “Edit”, then “Replace this drive”. LocaFiles copies everything, checks each file and carries on with the new one. The old drive is not erased: keep it plugged in until the end. Or plug it into a computer and delete what you no longer need. Careful: if a photo is only on that drive, deleting it makes it disappear for ever.</p>
 
-<h2 id="trash">Getting back a deleted or replaced file</h2>
-<p>A file deleted from LocaFiles goes to the storage’s <strong>trash</strong>. In “Storages”, tap “Open”, then “Trash”: the “Restore” button puts it back in its place. Items stay there for 30 days, then are erased.</p>
-<p>When a backup replaces a file with a newer version, the old one is kept. Tick the file, then “Versions”: you can download an earlier version or put it back. If the file is still on your device, the next backup will put the device’s version back: to keep the earlier one, download it. LocaFiles keeps the last five, for 90 days.</p>
+<h2 id="trash">Getting back a replaced file</h2>
+<p>When a backup replaces a file with a newer version, the old one is kept. In “View”, tap the three dots next to the file, then “Earlier versions”: you can download an earlier version or put it back. If the file is still on your device, the next backup will put the device’s version back: to keep the earlier one, download it. LocaFiles keeps the last five, for 90 days.</p>
 <p>A new file takes the name of a file you deleted from the source? LocaFiles keeps both: the earlier copy stays in place, and the new one is stored next to it, with “(2)” in its name.</p>
-<p>The trash and the versions are stored on the storage itself: they take up space for as long as they are kept. To free that space right away, empty the trash.</p>
+<p>Earlier versions are stored on the storage itself: they take up space for as long as they are kept. A file deleted with an older version of LocaFiles stays in the storage’s <strong>trash</strong> for 30 days: in “Storages”, tap “Open”, then “Options”, “Trash” and “Restore”.</p>
 
 <h2 id="two-copies">Two copies that watch each other</h2>
 <p>A backup uses at least one storage, two at most. With two, every time you look at a photo or open a file, LocaFiles reads it from one drive and checks the other. If a copy is damaged or missing, you still see your file, read from the other drive, and the faulty copy is written again and verified.</p>
 <p>If a rewritten file is still bad, the drive itself is failing: LocaFiles offers to try again, to verify the whole drive or to replace it. In “Storages”, “Edit” then “Full verification” reads every file again and shows a report — how many are damaged, and which — so you can decide knowingly.</p>
+
+<h2 id="format">A disk that all your devices can read</h2>
+<p><strong>If a device offers to “format” your backup disk, say no.</strong> Formatting erases everything. The question does not mean that the disk is broken: the device may simply not know how to read it. Plug it into the computer that made the copy.</p>
+<p>Every disk has a format, a way of arranging files:</p>
+<ul>
+  <li><strong>exFAT</strong>: read by Macs, PCs, iPhones and most Android phones. It is the right choice if you have different kinds of devices.</li>
+  <li><strong>NTFS</strong>, common on PCs: a Mac can read it, but cannot copy files to it. A phone may not be able to read it.</li>
+  <li><strong>APFS</strong> and <strong>Mac OS Extended</strong>, made by Apple: neither PCs nor Android phones can read them.</li>
+</ul>
+<p>On a computer, the installed app warns you when you add a disk that other devices cannot read. Changing the format erases the whole disk: do it only when it is empty, with Disk Utility on a Mac or File Explorer on Windows.</p>
 
 <h2 id="failure">If a drive fails</h2>
 <p>With two storages, your files are still on the other one. Plug in a new drive. In “Storages”, tap “Edit” on the old one, then “Replace this drive”. LocaFiles copies everything from the remaining copy and verifies every file.</p>
@@ -267,7 +318,10 @@
 <p>When you add a second storage to a backup, it also receives the files already deleted from the source: they are copied from the first one.</p>
 
 <h2 id="contact">Writing to us</h2>
-<p>In the app, at the bottom of the home screen, “Suggest an idea” sends us your ideas and problems. You can also write to <a href="mailto:contact.safeloc.ch@gmail.com">contact.safeloc.ch@gmail.com</a>.</p>
+<p>A problem? Look for the answer on this page first, or in <a href="lost-phone.html">“I lost or changed my phone”</a>. Otherwise, write to <a href="mailto:contact.safeloc.ch@gmail.com">contact.safeloc.ch@gmail.com</a>.</p>
+<div class="callout">
+  <p><strong>LocaFiles is free and looked after in spare time.</strong> You will get an automatic reply. We read e-mails, but we cannot answer everyone or promise a reply time. Only requests about your personal data have a deadline: thirty days.</p>
+</div>
 
       </div>
   </div>
@@ -290,6 +344,7 @@
             <li><a href="../app/">Open the web app</a></li>
             <li><a href="demos.html">Demos</a></li>
             <li><a href="help.html">Help</a></li>
+            <li><a href="lost-phone.html">Lost or new phone</a></li>
           </ul>
         </nav>
         <nav class="foot-nav" aria-label="Information">
@@ -309,7 +364,7 @@
       </div>
       <div class="wrap foot-fine">
         <p>This site sets no cookies, does not measure your visit and loads nothing from any other site.</p>
-        <p>LocaFiles 1.0.18</p>
+        <p>LocaFiles 1.1.4</p>
       </div>
     </footer>
     <script src="../assets/site.js" defer></script>

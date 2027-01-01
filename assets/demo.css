@@ -150,6 +150,10 @@
   background: var(--dm-ok-soft);
   color: var(--dm-ok);
 }
+.dm-badge.is-once {
+  background: var(--dm-once);
+  color: var(--dm-on-once);
+}
 .dm-badge.is-twice {
   background: var(--dm-twice);
   color: var(--dm-on-twice);
@@ -778,7 +782,7 @@
     flex-wrap: wrap;
     gap: 4px 6px;
   }
-  /* Comme sur un petit téléphone : les noms se lisent du côté « From ». */
+  /* Comme sur un petit téléphone : les noms se lisent du côté « De ». */
   .dm-side.is-to .dm-file-name,
   .dm-card .dm-route,
   .dm-box-sub > .dm-note {
@@ -821,7 +825,7 @@
     flex-wrap: wrap;
     gap: 4px 12px;
   }
-  /* Les noms se lisent du côté « From » ; dans deux boîtes côte à côte, l'image suffit, et le mot dès que l'état change. */
+  /* Les noms se lisent du côté « De » ; dans deux boîtes côte à côte, l'image suffit, et le mot dès que l'état change. */
   .dm-side.n2 .dm-files {
     gap: 4px 6px;
   }

@@ -428,6 +428,8 @@ code {
   --dm-brand-text: var(--blue-strong);
   --dm-ok: var(--ok);
   --dm-ok-soft: var(--ok-soft);
+  --dm-once: #fb923c;
+  --dm-on-once: #3b1500;
   --dm-twice: #15803d;
   --dm-on-twice: #fff;
   --dm-warn: var(--warn);
@@ -1738,6 +1740,12 @@ details > :not(summary) + :not(summary) {
 .guide-steps > li::before {
   content: counter(guide);
   font: 800 1.9rem / 1.15 var(--display);
+  color: var(--blue);
+}
+.lost-pic {
+  display: block;
+  width: 100%;
+  max-width: 18rem;
   color: var(--blue);
 }
 .guide-steps h3 {

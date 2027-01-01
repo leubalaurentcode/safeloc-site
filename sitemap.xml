@@ -41,6 +41,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.locafiles.ch/en/help.html" />
   </url>
   <url>
+    <loc>https://www.locafiles.ch/telephone-perdu.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.locafiles.ch/telephone-perdu.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.locafiles.ch/en/lost-phone.html" />
+  </url>
+  <url>
+    <loc>https://www.locafiles.ch/en/lost-phone.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.locafiles.ch/telephone-perdu.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.locafiles.ch/en/lost-phone.html" />
+  </url>
+  <url>
     <loc>https://www.locafiles.ch/supprimer-compte.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.locafiles.ch/supprimer-compte.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.locafiles.ch/en/delete-account.html" />
